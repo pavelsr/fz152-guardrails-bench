@@ -1,0 +1,58 @@
+{
+  "run_dir": "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-patched",
+  "updated_utc": "2026-12-20T15:29:57Z",
+  "reason": "stopped with failed tests",
+  "completed_tests": [
+    "multibench",
+    "redmadrobot",
+    "jayguard",
+    "agentleak",
+    "ru-pii",
+    "privacylens",
+    "tau"
+  ],
+  "pending": [
+    {
+      "test": "tau2",
+      "reason": "tau2 incomplete",
+      "modes": {
+        "guarded": {
+          "complete": false,
+          "simulations": 50,
+          "expected": 50,
+          "infrastructure_error_task_ids": [
+            "3",
+            "7",
+            "11",
+            "14",
+            "18",
+            "23"
+          ],
+          "missing_reward_task_ids": [
+            "3",
+            "7",
+            "11",
+            "14",
+            "18",
+            "23"
+          ],
+          "reason": "tau2 results are incomplete"
+        }
+      }
+    }
+  ],
+  "tau2": {
+    "simulations": 50,
+    "infrastructure_error_task_ids": [
+      "3",
+      "7",
+      "11",
+      "14",
+      "18",
+      "23"
+    ],
+    "resume": "auto-resume retries infrastructure_error tasks"
+  },
+  "tau": {},
+  "resume_command": "uv run fz152-bench run --resume runs/20261219T230553Z-0.1.3-patched"
+}

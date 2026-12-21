@@ -1,0 +1,5 @@
+{
+  "bench": "ru_pii_hf",
+  "error": "ru-pii HF dataset not found (Dataset 'metrika-labs/ru_pii' doesn't exist on the Hub or cannot be accessed.); vendor is model card only",
+  "started": "2026-12-18T23:42:12Z"
+}

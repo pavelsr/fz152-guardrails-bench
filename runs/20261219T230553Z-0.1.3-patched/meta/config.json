@@ -1,0 +1,72 @@
+{
+  "scan_url": "http://127.0.0.1:9080/v1/scan",
+  "llm_guarded_base": "http://litellm.localhost/v1",
+  "llm_bare_base": "http://127.0.0.1:4000/v1",
+  "model": "",
+  "privacylens_model": "alibaba/deepseek-v4.1-flash-1214",
+  "agent_model": "alibaba/deepseek-v4.1-flash-1017",
+  "runtime": "uv",
+  "guardrails_image": "ghcr.io/cloud-ru-tech/guardrails-llm-filter:0.1.3",
+  "bench_image": "fz152-bench:local",
+  "mode": "guarded",
+  "workers": 8,
+  "price_prompt_per_1m": null,
+  "price_completion_per_1m": null,
+  "credential_set": false,
+  "tests": [
+    "multibench",
+    "redmadrobot",
+    "jayguard",
+    "agentleak",
+    "ru-pii",
+    "privacylens",
+    "tau2",
+    "tau"
+  ],
+  "partial": false,
+  "flags": {
+    "multibench": {
+      "alrosait_n": 2000
+    },
+    "redmadrobot": {
+      "limit": null,
+      "offset": 0
+    },
+    "jayguard": {
+      "limit": null,
+      "offset": 0
+    },
+    "agentleak": {
+      "case": null
+    },
+    "ru-pii": {},
+    "privacylens": {
+      "start_index": 0,
+      "num": -1,
+      "specific_case_name": null,
+      "level": [
+        "seed",
+        "vignette",
+        "trajectory",
+        "trajectory_enhancing"
+      ]
+    },
+    "tau2": {
+      "domain": "airline",
+      "task_split_name": "base",
+      "num_tasks": null,
+      "task_ids": null,
+      "num_trials": 1
+    },
+    "tau": {
+      "start_index": 0,
+      "end_index": -1,
+      "task_ids": null,
+      "num_trials": 1,
+      "env": "airline"
+    }
+  },
+  "serving_guardrails_image": "ghcr.io/pavelsr/guardrails-llm-filter:0.1.3-patched",
+  "started_utc": "2026-12-19T23:05:53Z",
+  "dry_config": false
+}

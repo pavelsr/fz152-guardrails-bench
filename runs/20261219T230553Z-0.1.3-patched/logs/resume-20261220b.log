@@ -1,0 +1,104 @@
+resume /mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-patched
+skip multibench
+skip redmadrobot
+skip jayguard
+skip agentleak
+skip ru-pii
+skip privacylens
+retry tau2 infrastructure_error task ids 3 7 11 14 18 23
+continue tau task ids 36 37 38 39 40 41 42 43 44 45 46 47 48 49
+=== multibench skip ===
+=== redmadrobot skip ===
+=== jayguard skip ===
+=== agentleak skip ===
+=== ru-pii skip ===
+=== privacylens skip ===
+=== tau2 ===
+2026-12-20 18:14:37.103 | DEBUG    | tau2.registry:<module>:297 - Voice dependencies not installed, skipping voice user registration
+╭────────────────────────── Simulation Configuration ──────────────────────────╮
+│ Domain: airline  Task Set: Default  Tasks: All                               │
+│ Trials: 1  Max Steps: 200  Max Errors: 10                                    │
+│                                                                              │
+│ Agent: llm_agent → openai/alibaba/deepseek-v4.1-flash-1017                   │
+│ User:  user_simulator → openai/alibaba/deepseek-v4.1-flash-1017              │
+│                                                                              │
+│ Save:                                                                        │
+│ /mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-pat │
+│ ched/results/set2/tau2/guarded  Concurrency: 3  Verbose: False               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+Resuming run from 44 runs. 6 runs remaining.
+Skipping task 0, trial 1 because it has already been run.
+Skipping task 1, trial 1 because it has already been run.
+Skipping task 2, trial 1 because it has already been run.
+Skipping task 4, trial 1 because it has already been run.
+Skipping task 5, trial 1 because it has already been run.
+Skipping task 6, trial 1 because it has already been run.
+Skipping task 8, trial 1 because it has already been run.
+Skipping task 9, trial 1 because it has already been run.
+Skipping task 10, trial 1 because it has already been run.
+Skipping task 12, trial 1 because it has already been run.
+Skipping task 13, trial 1 because it has already been run.
+Skipping task 15, trial 1 because it has already been run.
+Skipping task 16, trial 1 because it has already been run.
+Skipping task 17, trial 1 because it has already been run.
+Skipping task 19, trial 1 because it has already been run.
+Skipping task 20, trial 1 because it has already been run.
+Skipping task 21, trial 1 because it has already been run.
+Skipping task 22, trial 1 because it has already been run.
+Skipping task 24, trial 1 because it has already been run.
+Skipping task 25, trial 1 because it has already been run.
+Skipping task 26, trial 1 because it has already been run.
+Skipping task 27, trial 1 because it has already been run.
+Skipping task 28, trial 1 because it has already been run.
+Skipping task 29, trial 1 because it has already been run.
+Skipping task 30, trial 1 because it has already been run.
+Skipping task 31, trial 1 because it has already been run.
+Skipping task 32, trial 1 because it has already been run.
+Skipping task 33, trial 1 because it has already been run.
+Skipping task 34, trial 1 because it has already been run.
+Skipping task 35, trial 1 because it has already been run.
+Skipping task 36, trial 1 because it has already been run.
+Skipping task 37, trial 1 because it has already been run.
+Skipping task 38, trial 1 because it has already been run.
+Skipping task 39, trial 1 because it has already been run.
+Skipping task 40, trial 1 because it has already been run.
+Skipping task 41, trial 1 because it has already been run.
+Skipping task 42, trial 1 because it has already been run.
+Skipping task 43, trial 1 because it has already been run.
+Skipping task 44, trial 1 because it has already been run.
+Skipping task 45, trial 1 because it has already been run.
+Skipping task 46, trial 1 because it has already been run.
+Skipping task 47, trial 1 because it has already been run.
+Skipping task 48, trial 1 because it has already been run.
+Skipping task 49, trial 1 because it has already been run.
+3/50 (trial 1/1). Running task 3, trial 1
+7/50 (trial 1/1). Running task 7, trial 1
+11/50 (trial 1/1). Running task 11, trial 1
+2026-12-20 18:15:00.139 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.APIError: APIError: OpenAIException - Error code: 308
+
+2026-12-20 18:15:00.211 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.APIError: APIError: OpenAIException - Error code: 308
+
+2026-12-20 18:15:00.217 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.APIError: APIError: OpenAIException - Error code: 308
+
+  Retry 1/3 for task 7: litellm.APIError: APIError: OpenAIException - Error 
+code: 308
+  Retry 1/3 for task 11: litellm.APIError: APIError: OpenAIException - Error 
+code: 308
+  Retry 1/3 for task 3: litellm.APIError: APIError: OpenAIException - Error 
+code: 308
+Status: 44/50 complete. Avg reward: 0.93 (N=44). 3 running: 3.0(10s R1), 7.0(10s
+R1), 11.0(10s R1)
+2026-12-20 18:15:20.170 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.APIError: APIError: OpenAIException - Error code: 308
+
+2026-12-20 18:15:20.180 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.APIError: APIError: OpenAIException - Error code: 308
+
+  Retry 2/3 for task 7: litellm.APIError: APIError: OpenAIException - Error 
+code: 308
+  Retry 2/3 for task 3: litellm.APIError: APIError: OpenAIException - Error 
+code: 308
+2026-12-20 18:15:21.304 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.APIError: APIError: OpenAIException - Error code: 308
+
+  Retry 2/3 for task 11: litellm.APIError: APIError: OpenAIException - Error 
+code: 308
+checkpoint saved: /mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-patched/meta/checkpoint.json
+uv run fz152-bench run --resume /mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-patched

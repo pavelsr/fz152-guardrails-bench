@@ -1,0 +1,62 @@
+{
+  "tests": [
+    {
+      "name": "tau",
+      "set": "set2",
+      "model": "alibaba/deepseek-v4.1-flash-1017",
+      "endpoint": "http://llm.localhost/v1",
+      "elapsed_sec": 2628.4710700511932,
+      "elapsed_min": 43.8079,
+      "elapsed_hours": 0.730131,
+      "prompt_tokens": 5092920,
+      "completion_tokens": 271176,
+      "total_tokens": 5364096,
+      "requests": 1052,
+      "missing_usage": 0,
+      "status": "ok",
+      "note": ""
+    }
+  ],
+  "totals": {
+    "set1": {
+      "elapsed_sec": 0,
+      "elapsed_min": 0.0,
+      "elapsed_hours": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "requests": 0,
+      "missing_usage": 0,
+      "n_tests": 0
+    },
+    "set2": {
+      "elapsed_sec": 2628.4710700511932,
+      "elapsed_min": 43.8079,
+      "elapsed_hours": 0.730131,
+      "prompt_tokens": 5092920,
+      "completion_tokens": 271176,
+      "total_tokens": 5364096,
+      "requests": 1052,
+      "missing_usage": 0,
+      "n_tests": 1
+    },
+    "all": {
+      "elapsed_sec": 2628.4710700511932,
+      "elapsed_min": 43.8079,
+      "elapsed_hours": 0.730131,
+      "prompt_tokens": 5092920,
+      "completion_tokens": 271176,
+      "total_tokens": 5364096,
+      "requests": 1052,
+      "missing_usage": 0,
+      "n_tests": 1,
+      "wall_elapsed_sec": 2628.4890439510345,
+      "wall_elapsed_min": 43.8082,
+      "wall_elapsed_hours": 0.730136
+    }
+  },
+  "cost": {
+    "cost": null,
+    "reason": "price not set: FZ152_PRICE_PROMPT_PER_1M and FZ152_PRICE_COMPLETION_PER_1M"
+  }
+}

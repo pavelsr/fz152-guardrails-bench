@@ -1,0 +1,188 @@
+{
+  "started": "2026-12-18T23:41:16Z",
+  "api": "http://127.0.0.1:9080/v1/scan",
+  "sample_n": 2000,
+  "benches": {
+    "hivetrace_pii_bench": {
+      "bench": "hivetrace_pii_bench",
+      "control": "guardrails",
+      "n": 1810,
+      "span_micro": {
+        "tp": 1502,
+        "fp": 2,
+        "fn": 165,
+        "precision": 0.99867,
+        "recall": 0.90102,
+        "f1": 0.947335
+      },
+      "per_type_recall": {
+        "ADDRESS": {
+          "gold": 176,
+          "recall": 0.715909
+        },
+        "CARD": {
+          "gold": 92,
+          "recall": 1.0
+        },
+        "CVC": {
+          "gold": 77,
+          "recall": 0.688312
+        },
+        "EMAIL": {
+          "gold": 173,
+          "recall": 0.99422
+        },
+        "INN": {
+          "gold": 118,
+          "recall": 1.0
+        },
+        "KPP": {
+          "gold": 94,
+          "recall": 0.978723
+        },
+        "NAME": {
+          "gold": 228,
+          "recall": 0.837719
+        },
+        "OGRN": {
+          "gold": 93,
+          "recall": 1.0
+        },
+        "OGRNIP": {
+          "gold": 87,
+          "recall": 1.0
+        },
+        "PASSPORT": {
+          "gold": 120,
+          "recall": 0.875
+        },
+        "PHONE": {
+          "gold": 217,
+          "recall": 0.9447
+        },
+        "SNILS": {
+          "gold": 97,
+          "recall": 1.0
+        },
+        "TOKEN": {
+          "gold": 95,
+          "recall": 0.747368
+        }
+      },
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 8,
+      "started": "2026-12-18T23:41:25Z",
+      "elapsed_sec": 9.57,
+      "finished": "2026-12-18T23:41:25Z"
+    },
+    "alexen2_pii_ner_ru": {
+      "bench": "alexen2_pii_ner_ru",
+      "control": "guardrails",
+      "n": 1000,
+      "span_micro": {
+        "tp": 1044,
+        "fp": 12,
+        "fn": 226,
+        "precision": 0.988636,
+        "recall": 0.822047,
+        "f1": 0.897678
+      },
+      "per_type_recall": {
+        "EMAIL": {
+          "gold": 280,
+          "recall": 0.857143
+        },
+        "NAME": {
+          "gold": 580,
+          "recall": 0.67931
+        },
+        "PHONE": {
+          "gold": 410,
+          "recall": 1.0
+        }
+      },
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 8,
+      "started": "2026-12-18T23:41:28Z",
+      "elapsed_sec": 2.52,
+      "finished": "2026-12-18T23:41:28Z"
+    },
+    "alrosait_pii_synthetic_ru": {
+      "bench": "alrosait_pii_synthetic_ru",
+      "control": "guardrails",
+      "n": 2000,
+      "span_micro": {
+        "tp": 0,
+        "fp": 1898,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "per_type_recall": {},
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 8,
+      "started": "2026-12-18T23:41:34Z",
+      "elapsed_sec": 5.64,
+      "finished": "2026-12-18T23:41:34Z"
+    },
+    "redmadrobot_pii_benchmark": {
+      "bench": "redmadrobot_pii_benchmark",
+      "control": "guardrails",
+      "n": 2000,
+      "span_micro": {
+        "tp": 0,
+        "fp": 708,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "per_type_recall": {},
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 8,
+      "started": "2026-12-18T23:41:41Z",
+      "elapsed_sec": 7.43,
+      "finished": "2026-12-18T23:41:41Z"
+    },
+    "jayguard_ner_benchmark": {
+      "bench": "jayguard_ner_benchmark",
+      "control": "guardrails",
+      "n": 850,
+      "span_micro": {
+        "tp": 0,
+        "fp": 436,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "per_type_recall": {},
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 8,
+      "started": "2026-12-18T23:41:48Z",
+      "elapsed_sec": 6.38,
+      "finished": "2026-12-18T23:41:48Z"
+    },
+    "ru_pii_local": {
+      "bench": "ru_pii_local",
+      "control": "guardrails",
+      "n": 0,
+      "span_micro": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "per_type_recall": {},
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 8,
+      "started": "2026-12-18T23:41:48Z",
+      "elapsed_sec": 0.0,
+      "finished": "2026-12-18T23:41:48Z"
+    }
+  },
+  "finished": "2026-12-18T23:41:48Z"
+}

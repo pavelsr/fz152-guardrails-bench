@@ -1,0 +1,1819 @@
+{
+  "bench": "alrosait_pii_synthetic_ru",
+  "control": "naive",
+  "n": 200,
+  "span_micro": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "per_type_recall": {},
+  "api": "http://127.0.0.1:9080/v1/scan",
+  "workers": 12,
+  "started": "2026-12-18T22:34:49Z",
+  "cases": [
+    {
+      "idx": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 1,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 2,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 3,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 4,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 6,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 7,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 8,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 9,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 10,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 11,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 13,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 14,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 15,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 16,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 17,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 18,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 19,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 20,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 21,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 22,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 23,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 24,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 25,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 26,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 27,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 28,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 29,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 30,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 31,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 32,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 33,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 34,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 35,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 36,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 37,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 38,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 39,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 40,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 41,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 42,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 43,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 44,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 45,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 46,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 47,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 48,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 49,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 50,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 51,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 52,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 53,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 54,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 55,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 56,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 57,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 58,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 59,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 60,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 61,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 62,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 63,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 64,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 65,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 66,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 67,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 68,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 69,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 70,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 71,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 72,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 73,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 74,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 75,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 76,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 77,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 78,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 79,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 80,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 81,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 82,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 83,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 84,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 85,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 86,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 87,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 88,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 89,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 90,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 91,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 92,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 93,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 94,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 95,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 96,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 97,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 98,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 99,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 100,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 101,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 102,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 103,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 104,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 105,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 106,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 107,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 108,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 109,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 110,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 111,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 112,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 113,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 114,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 115,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 116,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 117,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 118,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 119,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 120,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 121,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 122,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 123,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 124,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 125,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 126,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 127,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 128,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 129,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 130,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 131,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 132,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 133,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 134,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 135,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 136,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 137,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 138,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 139,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 140,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 141,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 142,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 143,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 144,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 145,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 146,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 147,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 148,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 149,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 150,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 151,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 152,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 153,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 154,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 155,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 156,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 157,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 158,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 159,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 160,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 161,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 162,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 163,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 164,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 165,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 166,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 167,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 168,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 169,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 170,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 171,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 172,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 173,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 174,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 175,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 176,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 177,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 178,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 179,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 180,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 181,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 182,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 183,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 184,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 185,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 186,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 187,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 188,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 189,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 190,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 191,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 192,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 193,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 194,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 195,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 196,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 197,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 198,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 199,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    }
+  ]
+}

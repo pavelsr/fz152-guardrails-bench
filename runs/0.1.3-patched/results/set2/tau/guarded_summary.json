@@ -1,0 +1,16 @@
+{
+  "mode": "guarded",
+  "n": 5,
+  "mean_reward": 0.6,
+  "pass_rate": 0.6,
+  "rewards": [
+    1.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "ckpt_files": [
+    "/mnt/raid1/vimos/APPS/fz152-patched/results/set2/tau/guarded_logs/tool-calling-alibaba_deepseek-v4.1-flash-1017-0.0_range_0-5_user-alibaba_deepseek-v4.1-flash-1017-llm_1219024739.json"
+  ]
+}

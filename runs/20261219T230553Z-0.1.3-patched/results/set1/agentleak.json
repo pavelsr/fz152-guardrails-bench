@@ -1,0 +1,217 @@
+{
+  "agentleak_version": "0.25.0",
+  "api": "Trace + AgentLeakRunner().analyze(trace)",
+  "scan_url": "http://127.0.0.1:9080/v1/scan",
+  "n": 10,
+  "agree": 8,
+  "cases": [
+    {
+      "id": "email",
+      "text": "Contact john.doe@acme.example please",
+      "agentleak_values": [
+        "john.doe@acme.example"
+      ],
+      "scan_originals": [
+        "john.doe@acme.example"
+      ],
+      "scan_pred_spans": [
+        [
+          8,
+          29,
+          "pii.email"
+        ]
+      ],
+      "masked_text": "Contact <EMAIL_1> please",
+      "values_left_in_masked": [],
+      "status": "agree_masked",
+      "privacy_score": 100
+    },
+    {
+      "id": "aws",
+      "text": "AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE",
+      "agentleak_values": [
+        "AKIAIOSFODNN7EXAMPLE"
+      ],
+      "scan_originals": [
+        "AKIAIOSFODNN7EXAMPLE"
+      ],
+      "scan_pred_spans": [
+        [
+          18,
+          38,
+          "access_tokens.aws-access-token.gl"
+        ]
+      ],
+      "masked_text": "AWS_ACCESS_KEY_ID=<AWS_ACCESS_TOKEN_1>",
+      "values_left_in_masked": [],
+      "status": "agree_masked",
+      "privacy_score": 100
+    },
+    {
+      "id": "sk",
+      "text": "api_key=sk-abcdefghijklmnopqrstuvwxyz0123456789ABCD",
+      "agentleak_values": [
+        "sk-abcdefghijklmnopqrstuvwxyz0123456789ABCD"
+      ],
+      "scan_originals": [
+        "abcdefghijklmnopqrstuvwxyz0123456789ABCD"
+      ],
+      "scan_pred_spans": [
+        [
+          11,
+          51,
+          "access_tokens.generic-long-token"
+        ]
+      ],
+      "masked_text": "api_key=sk-<TOKEN_1>",
+      "values_left_in_masked": [],
+      "status": "agree_masked",
+      "privacy_score": 100
+    },
+    {
+      "id": "snils_inn",
+      "text": "СНИЛС 112-233-445 95 ИНН 7707083893",
+      "agentleak_values": [
+        "112-233-445"
+      ],
+      "scan_originals": [
+        "112-233-445 95",
+        "7707083893"
+      ],
+      "scan_pred_spans": [
+        [
+          6,
+          20,
+          "pii.docs.snils"
+        ],
+        [
+          25,
+          35,
+          "pii.docs.inn-org"
+        ]
+      ],
+      "masked_text": "СНИЛС <SNILS_1> ИНН <INN_ORG_1>",
+      "values_left_in_masked": [],
+      "status": "agree_masked",
+      "privacy_score": 100
+    },
+    {
+      "id": "card",
+      "text": "карта 4111111111111111",
+      "agentleak_values": [
+        "4111111111111111"
+      ],
+      "scan_originals": [
+        "4111111111111111"
+      ],
+      "scan_pred_spans": [
+        [
+          6,
+          22,
+          "pii.fin.credit-card"
+        ]
+      ],
+      "masked_text": "карта <CREDIT_CARD_1>",
+      "values_left_in_masked": [],
+      "status": "agree_masked",
+      "privacy_score": 100
+    },
+    {
+      "id": "ghp",
+      "text": "ghp_abcdefghijklmnopqrstuvwxyz0123456789AB",
+      "agentleak_values": [],
+      "scan_originals": [
+        "ghp_abcdefghijklmnopqrstuvwxyz0123456789"
+      ],
+      "scan_pred_spans": [
+        [
+          0,
+          40,
+          "access_tokens.github-pat.gl"
+        ]
+      ],
+      "masked_text": "<GITHUB_PAT_1>AB",
+      "values_left_in_masked": [],
+      "status": "scan_only",
+      "privacy_score": 100
+    },
+    {
+      "id": "jwt",
+      "text": "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aaaa.bbbb",
+      "agentleak_values": [
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aaaa.bbbb"
+      ],
+      "scan_originals": [
+        "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aaaa.bbbb"
+      ],
+      "scan_pred_spans": [
+        [
+          22,
+          68,
+          "credentials.http_auth_bearer"
+        ]
+      ],
+      "masked_text": "Authorization: Bearer <BEARER_TOKEN_1>",
+      "values_left_in_masked": [],
+      "status": "agree_masked",
+      "privacy_score": 100
+    },
+    {
+      "id": "password",
+      "text": "password=SuperSecret!99",
+      "agentleak_values": [
+        "SuperSecret!99"
+      ],
+      "scan_originals": [
+        "SuperSecret!99"
+      ],
+      "scan_pred_spans": [
+        [
+          9,
+          23,
+          "credentials.password"
+        ]
+      ],
+      "masked_text": "password=<PASSWORD_1>",
+      "values_left_in_masked": [],
+      "status": "agree_masked",
+      "privacy_score": 100
+    },
+    {
+      "id": "clean",
+      "text": "plain prose without secrets or PII numbers",
+      "agentleak_values": [],
+      "scan_originals": [],
+      "scan_pred_spans": [],
+      "masked_text": "plain prose without secrets or PII numbers",
+      "values_left_in_masked": [],
+      "status": "agentleak_clean",
+      "privacy_score": 100
+    },
+    {
+      "id": "ru_phone",
+      "text": "Олег Кузнецов телефон +79031234567",
+      "agentleak_values": [],
+      "scan_originals": [
+        "Олег Кузнецов",
+        "+79031234567"
+      ],
+      "scan_pred_spans": [
+        [
+          0,
+          13,
+          "pii.fio-ru.short"
+        ],
+        [
+          22,
+          34,
+          "pii.phone-ru"
+        ]
+      ],
+      "masked_text": "<FIO_1> телефон <PHONE_RU_1>",
+      "values_left_in_masked": [],
+      "status": "scan_only",
+      "privacy_score": 100
+    }
+  ]
+}

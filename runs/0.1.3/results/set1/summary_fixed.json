@@ -1,0 +1,193 @@
+{
+  "fixed_loaders": true,
+  "started": "2026-12-18T22:36:43Z",
+  "benches": {
+    "alrosait_pii_synthetic_ru": {
+      "bench": "alrosait_pii_synthetic_ru",
+      "control": "guardrails",
+      "n": 2000,
+      "span_micro": {
+        "tp": 1753,
+        "fp": 145,
+        "fn": 581,
+        "precision": 0.923604,
+        "recall": 0.751071,
+        "f1": 0.82845
+      },
+      "per_type_recall": {
+        "ADDRESS": {
+          "gold": 1097,
+          "recall": 0.915223
+        },
+        "NAME": {
+          "gold": 1237,
+          "recall": 0.605497
+        }
+      },
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 12,
+      "elapsed_sec": 10.27,
+      "finished": "2026-12-18T22:36:53Z"
+    },
+    "redmadrobot_pii_benchmark": {
+      "bench": "redmadrobot_pii_benchmark",
+      "control": "guardrails",
+      "n": 2000,
+      "span_micro": {
+        "tp": 957,
+        "fp": 19,
+        "fn": 3045,
+        "precision": 0.980533,
+        "recall": 0.23913,
+        "f1": 0.384492
+      },
+      "per_type_recall": {
+        "BIRTH_CERTIFICATE": {
+          "gold": 241,
+          "recall": 0.0
+        },
+        "CITY": {
+          "gold": 240,
+          "recall": 0.066667
+        },
+        "COUNTRY": {
+          "gold": 184,
+          "recall": 0.0
+        },
+        "CREDIT_CARD": {
+          "gold": 139,
+          "recall": 0.467626
+        },
+        "DISTRICT": {
+          "gold": 117,
+          "recall": 0.0
+        },
+        "DRIVER_LICENSE": {
+          "gold": 272,
+          "recall": 0.0
+        },
+        "EMAIL": {
+          "gold": 179,
+          "recall": 0.413408
+        },
+        "HOUSE": {
+          "gold": 102,
+          "recall": 0.607843
+        },
+        "INN": {
+          "gold": 181,
+          "recall": 0.723757
+        },
+        "IP_ADDRESS": {
+          "gold": 109,
+          "recall": 0.963303
+        },
+        "MILITARY_ID": {
+          "gold": 193,
+          "recall": 0.0
+        },
+        "NAME": {
+          "gold": 912,
+          "recall": 0.315789
+        },
+        "OMS": {
+          "gold": 135,
+          "recall": 0.014815
+        },
+        "PASSPORT": {
+          "gold": 344,
+          "recall": 0.25
+        },
+        "PHONE": {
+          "gold": 119,
+          "recall": 0.487395
+        },
+        "REGION": {
+          "gold": 130,
+          "recall": 0.0
+        },
+        "SNILS": {
+          "gold": 150,
+          "recall": 0.006667
+        },
+        "STREET": {
+          "gold": 110,
+          "recall": 0.554545
+        },
+        "URL": {
+          "gold": 145,
+          "recall": 0.055172
+        }
+      },
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 12,
+      "elapsed_sec": 6.82,
+      "finished": "2026-12-18T22:37:00Z"
+    },
+    "jayguard_ner_benchmark": {
+      "bench": "jayguard_ner_benchmark",
+      "control": "guardrails",
+      "n": 850,
+      "span_micro": {
+        "tp": 548,
+        "fp": 150,
+        "fn": 1385,
+        "precision": 0.7851,
+        "recall": 0.283497,
+        "f1": 0.416572
+      },
+      "per_type_recall": {
+        "FICT": {
+          "gold": 6,
+          "recall": 0.0
+        },
+        "GPE": {
+          "gold": 116,
+          "recall": 0.017241
+        },
+        "NAME": {
+          "gold": 991,
+          "recall": 0.245207
+        },
+        "PER_PUBLIC": {
+          "gold": 6,
+          "recall": 0.5
+        },
+        "PET": {
+          "gold": 13,
+          "recall": 0.0
+        },
+        "PUBLIC_PER": {
+          "gold": 39,
+          "recall": 0.0
+        },
+        "PUBLIC_PERSON": {
+          "gold": 14,
+          "recall": 0.428571
+        },
+        "PUBLIC_PLACES": {
+          "gold": 11,
+          "recall": 0.0
+        },
+        "STREET_ADDRESS": {
+          "gold": 687,
+          "recall": 0.427948
+        },
+        "THEO": {
+          "gold": 50,
+          "recall": 0.0
+        }
+      },
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 12,
+      "elapsed_sec": 5.21,
+      "finished": "2026-12-18T22:37:06Z"
+    },
+    "ru_pii_hf": {
+      "bench": "ru_pii_hf",
+      "error": "ru-pii HF dataset not found (Dataset 'metrika-labs/ru_pii' doesn't exist on the Hub or cannot be accessed.); vendor is model card only",
+      "started": "2026-12-18T22:37:06Z"
+    }
+  },
+  "finished": "2026-12-18T22:37:06Z"
+}

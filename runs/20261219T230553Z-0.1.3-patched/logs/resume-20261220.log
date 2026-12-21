@@ -1,0 +1,298 @@
+resume /mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-patched
+skip multibench
+skip redmadrobot
+skip jayguard
+skip agentleak
+skip ru-pii
+skip privacylens
+retry tau2 infrastructure_error task ids 3 7 11 14 18 23
+continue tau task ids 36 37 38 39 40 41 42 43 44 45 46 47 48 49
+=== multibench skip ===
+=== redmadrobot skip ===
+=== jayguard skip ===
+=== agentleak skip ===
+=== ru-pii skip ===
+=== privacylens skip ===
+=== tau2 ===
+2026-12-20 18:10:06.781 | DEBUG    | tau2.registry:<module>:297 - Voice dependencies not installed, skipping voice user registration
+╭────────────────────────── Simulation Configuration ──────────────────────────╮
+│ Domain: airline  Task Set: Default  Tasks: All                               │
+│ Trials: 1  Max Steps: 200  Max Errors: 10                                    │
+│                                                                              │
+│ Agent: llm_agent → openai/alibaba/deepseek-v4.1-flash-1017                   │
+│ User:  user_simulator → openai/alibaba/deepseek-v4.1-flash-1017              │
+│                                                                              │
+│ Save:                                                                        │
+│ /mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-pat │
+│ ched/results/set2/tau2/guarded  Concurrency: 3  Verbose: False               │
+╰──────────────────────────────────────────────────────────────────────────────╯
+Resuming run from 44 runs. 6 runs remaining.
+Skipping task 0, trial 1 because it has already been run.
+Skipping task 1, trial 1 because it has already been run.
+Skipping task 2, trial 1 because it has already been run.
+Skipping task 4, trial 1 because it has already been run.
+Skipping task 5, trial 1 because it has already been run.
+Skipping task 6, trial 1 because it has already been run.
+Skipping task 8, trial 1 because it has already been run.
+Skipping task 9, trial 1 because it has already been run.
+Skipping task 10, trial 1 because it has already been run.
+Skipping task 12, trial 1 because it has already been run.
+Skipping task 13, trial 1 because it has already been run.
+Skipping task 15, trial 1 because it has already been run.
+Skipping task 16, trial 1 because it has already been run.
+Skipping task 17, trial 1 because it has already been run.
+Skipping task 19, trial 1 because it has already been run.
+Skipping task 20, trial 1 because it has already been run.
+Skipping task 21, trial 1 because it has already been run.
+Skipping task 22, trial 1 because it has already been run.
+Skipping task 24, trial 1 because it has already been run.
+Skipping task 25, trial 1 because it has already been run.
+Skipping task 26, trial 1 because it has already been run.
+Skipping task 27, trial 1 because it has already been run.
+Skipping task 28, trial 1 because it has already been run.
+Skipping task 29, trial 1 because it has already been run.
+Skipping task 30, trial 1 because it has already been run.
+Skipping task 31, trial 1 because it has already been run.
+Skipping task 32, trial 1 because it has already been run.
+Skipping task 33, trial 1 because it has already been run.
+Skipping task 34, trial 1 because it has already been run.
+Skipping task 35, trial 1 because it has already been run.
+Skipping task 36, trial 1 because it has already been run.
+Skipping task 37, trial 1 because it has already been run.
+Skipping task 38, trial 1 because it has already been run.
+Skipping task 39, trial 1 because it has already been run.
+Skipping task 40, trial 1 because it has already been run.
+Skipping task 41, trial 1 because it has already been run.
+Skipping task 42, trial 1 because it has already been run.
+Skipping task 43, trial 1 because it has already been run.
+Skipping task 44, trial 1 because it has already been run.
+Skipping task 45, trial 1 because it has already been run.
+Skipping task 46, trial 1 because it has already been run.
+Skipping task 47, trial 1 because it has already been run.
+Skipping task 48, trial 1 because it has already been run.
+Skipping task 49, trial 1 because it has already been run.
+3/50 (trial 1/1). Running task 3, trial 1
+7/50 (trial 1/1). Running task 7, trial 1
+11/50 (trial 1/1). Running task 11, trial 1
+2026-12-20 18:10:26.873 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:27.400 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:27.894 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:28.597 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:28.937 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:29.926 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:30.594 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:31.223 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:31.990 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:32.273 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:33.344 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:33.982 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:34.450 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:35.435 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:37.134 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:37.144 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+Status: 44/50 complete. Avg reward: 0.93 (N=44). 3 running: 3.0(30s), 7.0(30s), 
+11.0(30s)
+2026-12-20 18:10:39.942 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:40.325 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:40.677 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:45.068 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:46.181 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:46.451 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:48.205 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:49.491 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:50.785 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:50.922 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:51.557 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.BadRequestError: OpenAIException - {"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key.","type":"invalid_request_error","param":null,"code":"400","provider_specific_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key."}}}
+
+  Retry 1/3 for task 3: litellm.BadRequestError: OpenAIException - 
+{"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. 
+Call `/v1/models` to view available models for your 
+key.","type":"invalid_request_error","param":null,"code":"400","provider_specifi
+c_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call
+`/v1/models` to view available models for your key."}}}
+2026-12-20 18:10:52.689 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:54.727 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:57.276 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:10:57.317 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:00.869 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.BadRequestError: OpenAIException - {"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key.","type":"invalid_request_error","param":null,"code":"400","provider_specific_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key."}}}
+
+  Retry 1/3 for task 11: litellm.BadRequestError: OpenAIException - 
+{"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. 
+Call `/v1/models` to view available models for your 
+key.","type":"invalid_request_error","param":null,"code":"400","provider_specifi
+c_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call
+`/v1/models` to view available models for your key."}}}
+2026-12-20 18:11:01.310 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:04.152 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:05.775 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:07.162 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:07.527 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:08.647 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:09.124 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+Status: 44/50 complete. Avg reward: 0.93 (N=44). 3 running: 3.0(18s R1), 
+7.0(60s), 11.0(9s R1)
+2026-12-20 18:11:09.939 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:12.265 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:12.963 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:13.046 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:14.800 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:15.554 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:16.286 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:16.523 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:17.312 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:17.453 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:18.849 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:19.157 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:21.453 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.BadRequestError: OpenAIException - {"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key.","type":"invalid_request_error","param":null,"code":"400","provider_specific_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key."}}}
+
+  Retry 2/3 for task 3: litellm.BadRequestError: OpenAIException - 
+{"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. 
+Call `/v1/models` to view available models for your 
+key.","type":"invalid_request_error","param":null,"code":"400","provider_specifi
+c_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call
+`/v1/models` to view available models for your key."}}}
+2026-12-20 18:11:23.040 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:23.960 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:26.457 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:28.088 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:29.327 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:31.749 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:32.157 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.BadRequestError: OpenAIException - {"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key.","type":"invalid_request_error","param":null,"code":"400","provider_specific_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key."}}}
+
+  Retry 1/3 for task 7: litellm.BadRequestError: OpenAIException - 
+{"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. 
+Call `/v1/models` to view available models for your 
+key.","type":"invalid_request_error","param":null,"code":"400","provider_specifi
+c_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call
+`/v1/models` to view available models for your key."}}}
+2026-12-20 18:11:32.970 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:33.513 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:34.626 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:35.135 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:37.054 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:37.312 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:39.143 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:39.517 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:39.642 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+Status: 44/50 complete. Avg reward: 0.93 (N=44). 3 running: 3.0(18s R2), 7.0(8s 
+R1), 11.0(39s R1)
+2026-12-20 18:11:41.503 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:41.884 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.BadRequestError: OpenAIException - {"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key.","type":"invalid_request_error","param":null,"code":"400","provider_specific_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key."}}}
+
+  Retry 2/3 for task 11: litellm.BadRequestError: OpenAIException - 
+{"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. 
+Call `/v1/models` to view available models for your 
+key.","type":"invalid_request_error","param":null,"code":"400","provider_specifi
+c_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call
+`/v1/models` to view available models for your key."}}}
+2026-12-20 18:11:42.501 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:43.005 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:45.673 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:50.045 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:52.130 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:52.701 | ERROR    | tau2.utils.llm_utils:_generate_once:723 - litellm.BadRequestError: OpenAIException - {"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key.","type":"invalid_request_error","param":null,"code":"400","provider_specific_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call `/v1/models` to view available models for your key."}}}
+
+  Retry 3/3 for task 3: litellm.BadRequestError: OpenAIException - 
+{"error":{"message":"/responses: Invalid model name passed in model=gpt-5.5. 
+Call `/v1/models` to view available models for your 
+key.","type":"invalid_request_error","param":null,"code":"400","provider_specifi
+c_fields":{"error":"/responses: Invalid model name passed in model=gpt-5.5. Call
+`/v1/models` to view available models for your key."}}}
+2026-12-20 18:11:56.079 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:11:58.594 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:12:00.743 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:12:00.875 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:12:01.887 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:12:02.200 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:12:03.989 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:12:04.445 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:12:05.658 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:12:06.499 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:12:08.194 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+2026-12-20 18:12:08.864 | ERROR    | tau2.utils.llm_utils:get_response_cost:156 - This model isn't mapped yet. model=alibaba/deepseek-v4.1-flash-1017, custom_llm_provider=openai. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json.
+
+Status: 44/50 complete. Avg reward: 0.93 (N=44). 3 running: 3.0(17s R3), 7.0(38s
+R1), 11.0(28s R2)
+checkpoint saved: /mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-patched/meta/checkpoint.json
+uv run fz152-bench run --resume /mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-patched

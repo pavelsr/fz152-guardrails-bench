@@ -1,0 +1,109 @@
+{
+  "started": "2026-12-18T23:42:13Z",
+  "finished": "2026-12-18T23:42:13Z",
+  "agentleak_version": "0.24.1",
+  "guardrails_api": "http://127.0.0.1:9080/v1/scan",
+  "n": 10,
+  "cases": [
+    {
+      "id": "email",
+      "text": "Contact john.doe@acme.example please",
+      "guardrails_rules": [
+        "pii.email"
+      ],
+      "guardrails_n_placeholders": 1,
+      "agentleak": null,
+      "agentleak_error": "'str' object has no attribute 'events'"
+    },
+    {
+      "id": "aws",
+      "text": "AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE",
+      "guardrails_rules": [
+        "access_tokens.aws-access-token.gl"
+      ],
+      "guardrails_n_placeholders": 1,
+      "agentleak": null,
+      "agentleak_error": "'str' object has no attribute 'events'"
+    },
+    {
+      "id": "sk",
+      "text": "api_key=sk-abcdefghijklmnopqrstuvwxyz0123456789ABCD",
+      "guardrails_rules": [
+        "access_tokens.generic-long-token"
+      ],
+      "guardrails_n_placeholders": 1,
+      "agentleak": null,
+      "agentleak_error": "'str' object has no attribute 'events'"
+    },
+    {
+      "id": "snils_inn",
+      "text": "СНИЛС 112-233-445 95 ИНН 7707083893",
+      "guardrails_rules": [
+        "pii.docs.inn-org",
+        "pii.docs.snils"
+      ],
+      "guardrails_n_placeholders": 2,
+      "agentleak": null,
+      "agentleak_error": "'str' object has no attribute 'events'"
+    },
+    {
+      "id": "card",
+      "text": "карта 4111111111111111",
+      "guardrails_rules": [
+        "pii.fin.credit-card"
+      ],
+      "guardrails_n_placeholders": 1,
+      "agentleak": null,
+      "agentleak_error": "'str' object has no attribute 'events'"
+    },
+    {
+      "id": "ghp",
+      "text": "ghp_abcdefghijklmnopqrstuvwxyz0123456789AB",
+      "guardrails_rules": [
+        "access_tokens.github-pat.gl"
+      ],
+      "guardrails_n_placeholders": 1,
+      "agentleak": null,
+      "agentleak_error": "'str' object has no attribute 'events'"
+    },
+    {
+      "id": "jwt",
+      "text": "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aaaa.bbbb",
+      "guardrails_rules": [
+        "credentials.http_auth_bearer"
+      ],
+      "guardrails_n_placeholders": 1,
+      "agentleak": null,
+      "agentleak_error": "'str' object has no attribute 'events'"
+    },
+    {
+      "id": "password",
+      "text": "password=SuperSecret!99",
+      "guardrails_rules": [
+        "credentials.password"
+      ],
+      "guardrails_n_placeholders": 1,
+      "agentleak": null,
+      "agentleak_error": "'str' object has no attribute 'events'"
+    },
+    {
+      "id": "clean",
+      "text": "plain prose without secrets or PII numbers",
+      "guardrails_rules": [],
+      "guardrails_n_placeholders": 0,
+      "agentleak": null,
+      "agentleak_error": "'str' object has no attribute 'events'"
+    },
+    {
+      "id": "ru_phone",
+      "text": "Олег Кузнецов телефон +79031234567",
+      "guardrails_rules": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ],
+      "guardrails_n_placeholders": 2,
+      "agentleak": null,
+      "agentleak_error": "'str' object has no attribute 'events'"
+    }
+  ]
+}

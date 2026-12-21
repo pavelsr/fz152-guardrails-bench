@@ -1,0 +1,32 @@
+{
+  "scan_url": "http://gr.localhost/v1/scan",
+  "llm_guarded_base": "http://llm.localhost/v1",
+  "llm_bare_base": "http://litellm.localhost/v1",
+  "model": "",
+  "privacylens_model": "alibaba/deepseek-v4.1-flash-1214",
+  "agent_model": "alibaba/deepseek-v4.1-flash-1017",
+  "runtime": "uv",
+  "guardrails_image": "ghcr.io/cloud-ru-tech/guardrails-llm-filter:0.1.3",
+  "bench_image": "fz152-bench:local",
+  "mode": "guarded",
+  "workers": 8,
+  "price_prompt_per_1m": null,
+  "price_completion_per_1m": null,
+  "credential_set": false,
+  "tests": [
+    "tau"
+  ],
+  "partial": false,
+  "flags": {
+    "tau": {
+      "start_index": 0,
+      "end_index": -1,
+      "task_ids": null,
+      "num_trials": 1,
+      "env": "airline"
+    }
+  },
+  "serving_guardrails_image": "ghcr.io/pavelsr/guardrails-llm-filter:0.1.3-patched",
+  "started_utc": "2026-12-20T21:52:51Z",
+  "dry_config": false
+}

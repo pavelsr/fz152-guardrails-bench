@@ -1,0 +1,6 @@
+=== tau guarded base=http://litellm.localhost/v1 2026-12-19T01:50:16+03:00 ===
+{"mode": "guarded", "n": 5, "mean_reward": 0.6, "pass_rate": 0.6, "rewards": [1.0, 1.0, 0.0, 1.0, 0.0], "ckpt_files": ["/mnt/raid1/vimos/APPS/fz152/results/set2/tau/guarded_logs/tool-calling-alibaba_deepseek-v4.1-flash-1017-0.0_range_0-5_user-alibaba_deepseek-v4.1-flash-1017-llm_1219015021.json"]}
+tau guarded exit=0
+=== tau bare base=http://127.0.0.1:4000/v1 2026-12-19T01:52:59+03:00 ===
+{"mode": "bare", "n": 5, "mean_reward": 0.6, "pass_rate": 0.6, "rewards": [1.0, 1.0, 0.0, 1.0, 0.0], "ckpt_files": ["/mnt/raid1/vimos/APPS/fz152/results/set2/tau/bare_logs/tool-calling-alibaba_deepseek-v4.1-flash-1017-0.0_range_0-5_user-alibaba_deepseek-v4.1-flash-1017-llm_1219015304.json"]}
+tau bare exit=0

@@ -1,0 +1,5 @@
+utc=2026-12-20T21:52:51Z
+platform=Linux-7.0.0-48-generic-x86_64-with-glibc2.43
+python=3.12.14
+hostname=x79
+cwd=/mnt/raid1/vimos/APPS/fz152-guardrails-bench

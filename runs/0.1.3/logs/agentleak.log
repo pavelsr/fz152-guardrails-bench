@@ -1,0 +1,10 @@
+Downloading agentleak (1.8MiB)
+ Downloaded agentleak
+Installed 16 packages in 15ms
+{
+  "started": "2026-12-18T22:34:26Z",
+  "finished": "2026-12-18T22:34:26Z",
+  "agentleak_version": "0.24.1",
+  "guardrails_api": "http://127.0.0.1:9080/v1/scan",
+  "n": 10
+}

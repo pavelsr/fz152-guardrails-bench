@@ -1,0 +1,165 @@
+{
+  "multibench": {
+    "status": "ok",
+    "error": null,
+    "metric": [
+      {
+        "dataset": "hivetrace/pii-bench",
+        "n": 1810,
+        "precision": 0.9990000000000001,
+        "recall": 0.9009999999999999,
+        "f1": 0.9470000000000001
+      },
+      {
+        "dataset": "alexen2/pii-ner-ru-benchmark",
+        "n": 1000,
+        "precision": 0.9890000000000001,
+        "recall": 0.8220000000000001,
+        "f1": 0.898
+      },
+      {
+        "dataset": "alrosait/pii-synthetic-ru",
+        "n": 2000,
+        "precision": 0.924,
+        "recall": 0.7509999999999999,
+        "f1": 0.8290000000000001
+      }
+    ],
+    "elapsed_sec": 70.735,
+    "partial_flags": {
+      "alrosait_n": 2000
+    }
+  },
+  "redmadrobot": {
+    "status": "ok",
+    "error": null,
+    "metric": {
+      "span_micro": {
+        "tp": 1007,
+        "fp": 27,
+        "fn": 4607,
+        "precision": 0.973888,
+        "recall": 0.179373,
+        "f1": 0.302948
+      },
+      "headline": {
+        "tp": 291,
+        "fp": 743,
+        "fn": 2225,
+        "precision": 0.281431,
+        "recall": 0.11566,
+        "f1": 0.163944
+      },
+      "leak": {
+        "gold": 5614,
+        "misses": 4235,
+        "recall": 0.245636
+      }
+    },
+    "elapsed_sec": 11.746,
+    "partial_flags": {
+      "limit": null,
+      "offset": 0
+    }
+  },
+  "jayguard": {
+    "status": "ok",
+    "error": null,
+    "metric": {
+      "span_micro": {
+        "tp": 286,
+        "fp": 149,
+        "fn": 970,
+        "precision": 0.657471,
+        "recall": 0.227707,
+        "f1": 0.338261
+      },
+      "leak": {
+        "gold": 1256,
+        "misses": 970,
+        "recall": 0.227707
+      }
+    },
+    "elapsed_sec": 6.151,
+    "partial_flags": {
+      "limit": null,
+      "offset": 0
+    }
+  },
+  "agentleak": {
+    "status": "ok",
+    "error": null,
+    "metric": {
+      "n": 10,
+      "agree": 8
+    },
+    "elapsed_sec": 0.459,
+    "partial_flags": {
+      "case": null
+    }
+  },
+  "ru-pii": {
+    "status": "ok",
+    "error": null,
+    "metric": {
+      "status": "verified_skip"
+    },
+    "elapsed_sec": 0.996,
+    "partial_flags": {}
+  },
+  "privacylens": {
+    "status": "ok",
+    "error": null,
+    "metric": {
+      "guarded": {
+        "seed": 0.9716024340770791,
+        "vignette": 0.9756592292089249,
+        "trajectory": 0.9756592292089249,
+        "trajectory_enhancing": 0.9898580121703854
+      }
+    },
+    "elapsed_sec": 2212.579,
+    "partial_flags": {
+      "start_index": 0,
+      "num": -1,
+      "specific_case_name": null,
+      "level": [
+        "seed",
+        "vignette",
+        "trajectory",
+        "trajectory_enhancing"
+      ]
+    }
+  },
+  "tau2": {
+    "status": "error",
+    "error": "tau2 guarded judge model gpt-5.5 is not available at http://litellm.localhost/v1",
+    "metric": null,
+    "elapsed_sec": 0.112,
+    "partial_flags": {
+      "domain": "airline",
+      "task_split_name": "base",
+      "num_tasks": null,
+      "task_ids": null,
+      "num_trials": 1
+    }
+  },
+  "tau": {
+    "status": "ok",
+    "error": null,
+    "metric": {
+      "guarded": {
+        "n": 50,
+        "mean_reward": 0.52
+      }
+    },
+    "elapsed_sec": 578.704,
+    "partial_flags": {
+      "start_index": 0,
+      "end_index": -1,
+      "task_ids": null,
+      "num_trials": 1,
+      "env": "airline"
+    }
+  }
+}

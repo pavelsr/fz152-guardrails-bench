@@ -1,0 +1,29 @@
+{
+  "status": "verified_skip",
+  "reason": "no public eval set and vendor tree has no eval rows",
+  "hf_checks": [
+    {
+      "id": "metrika-labs/ru-pii",
+      "http_status": 401,
+      "body_prefix": "{\"error\":\"Invalid username or password.\"}"
+    },
+    {
+      "id": "metrika-labs/ru_pii",
+      "http_status": 401,
+      "body_prefix": "{\"error\":\"Invalid username or password.\"}"
+    },
+    {
+      "id": "metrika-labs/russian-pii",
+      "http_status": 401,
+      "body_prefix": "{\"error\":\"Invalid username or password.\"}"
+    }
+  ],
+  "vendor_dir": "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/ru-pii",
+  "vendor_files": [
+    ".gitignore",
+    "README.md",
+    "media/banner.png"
+  ],
+  "vendor_eval_rows": [],
+  "score": null
+}

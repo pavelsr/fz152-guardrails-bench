@@ -1,0 +1,11 @@
+.git
+.venv
+vendors
+runs
+results
+reports
+logs
+meta
+__pycache__
+.pytest_cache
+.env

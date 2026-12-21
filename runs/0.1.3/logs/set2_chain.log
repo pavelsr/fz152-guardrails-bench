@@ -1,0 +1,31 @@
+chain start 2026-12-19T01:37:51+03:00
+privacylens finished 2026-12-19T01:39:21+03:00
+start tau2 2026-12-19T01:39:21+03:00
+=== tau2 guarded 2026-12-19T01:39:25+03:00 ===
+tau2 guarded exit=0
+=== tau2 bare 2026-12-19T01:42:09+03:00 ===
+tau2 bare exit=0
+{
+  "finished_local": "2026-12-19T01:44:46",
+  "model": "alibaba/deepseek-v4.1-flash-1017",
+  "domain": "airline",
+  "num_tasks": 5,
+  "guardrails_image": "ghcr.io/cloud-ru-tech/guardrails-llm-filter:0.1.3"
+}
+DONE_TAU2
+tau2 done 2026-12-19T01:44:46+03:00
+start tau 2026-12-19T01:44:46+03:00
+=== tau guarded base=http://litellm.localhost/v1 2026-12-19T01:44:47+03:00 ===
+tau guarded exit=127
+=== tau bare base=http://127.0.0.1:4000/v1 2026-12-19T01:44:47+03:00 ===
+tau bare exit=127
+{
+  "finished_local": "2026-12-19T01:44:47",
+  "model": "alibaba/deepseek-v4.1-flash-1017",
+  "env": "airline",
+  "num_tasks": 5,
+  "guardrails_image": "ghcr.io/cloud-ru-tech/guardrails-llm-filter:0.1.3"
+}
+DONE_TAU
+tau done 2026-12-19T01:44:47+03:00
+CHAIN_DONE

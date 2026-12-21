@@ -1,0 +1,212 @@
+Installed 24 packages in 54ms
+[2026-12-18T22:34:24Z] loading hivetrace_pii_bench n=2000
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[2026-12-18T22:34:36Z] scoring hivetrace_pii_bench rows=1810
+[2026-12-18T22:34:38Z] DONE hivetrace_pii_bench F1=0.9473 P=0.9987 R=0.9010
+[2026-12-18T22:34:38Z] loading alexen2_pii_ner_ru n=1000
+Generating test split:   0%|          | 0/1000 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 1000/1000 [00:00<00:00, 116699.70 examples/s]
+[2026-12-18T22:34:42Z] scoring alexen2_pii_ner_ru rows=1000
+[2026-12-18T22:34:43Z] DONE alexen2_pii_ner_ru F1=0.8977 P=0.9886 R=0.8220
+[2026-12-18T22:34:43Z] loading alrosait_pii_synthetic_ru n=2000
+Generating train split:   0%|          | 0/4500 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 4500/4500 [00:00<00:00, 78915.13 examples/s]
+[2026-12-18T22:34:46Z] scoring alrosait_pii_synthetic_ru rows=2000
+[2026-12-18T22:34:49Z] DONE alrosait_pii_synthetic_ru F1=0.0000 P=0.0000 R=0.0000
+[2026-12-18T22:34:49Z] loading redmadrobot_pii_benchmark n=2000
+Generating test split:   0%|          | 0/2841 [00:00<?, ? examples/s]Generating test split: 100%|██████████| 2841/2841 [00:00<00:00, 67782.06 examples/s]
+[2026-12-18T22:34:52Z] scoring redmadrobot_pii_benchmark rows=2000
+[2026-12-18T22:34:56Z] DONE redmadrobot_pii_benchmark F1=0.0000 P=0.0000 R=0.0000
+[2026-12-18T22:34:56Z] loading jayguard_ner_benchmark n=2000
+Generating train split:   0%|          | 0/850 [00:00<?, ? examples/s]Generating train split: 100%|██████████| 850/850 [00:00<00:00, 36875.48 examples/s]
+[2026-12-18T22:35:01Z] scoring jayguard_ner_benchmark rows=850
+[2026-12-18T22:35:04Z] DONE jayguard_ner_benchmark F1=0.0000 P=0.0000 R=0.0000
+[2026-12-18T22:35:04Z] loading ru_pii_local n=2000
+[2026-12-18T22:35:04Z] scoring ru_pii_local rows=0
+[2026-12-18T22:35:04Z] DONE ru_pii_local F1=0.0000 P=0.0000 R=0.0000
+{
+  "started": "2026-12-18T22:34:24Z",
+  "api": "http://127.0.0.1:9080/v1/scan",
+  "sample_n": 2000,
+  "benches": {
+    "hivetrace_pii_bench": {
+      "bench": "hivetrace_pii_bench",
+      "control": "guardrails",
+      "n": 1810,
+      "span_micro": {
+        "tp": 1502,
+        "fp": 2,
+        "fn": 165,
+        "precision": 0.99867,
+        "recall": 0.90102,
+        "f1": 0.947335
+      },
+      "per_type_recall": {
+        "ADDRESS": {
+          "gold": 176,
+          "recall": 0.715909
+        },
+        "CARD": {
+          "gold": 92,
+          "recall": 1.0
+        },
+        "CVC": {
+          "gold": 77,
+          "recall": 0.688312
+        },
+        "EMAIL": {
+          "gold": 173,
+          "recall": 0.99422
+        },
+        "INN": {
+          "gold": 118,
+          "recall": 1.0
+        },
+        "KPP": {
+          "gold": 94,
+          "recall": 0.978723
+        },
+        "NAME": {
+          "gold": 228,
+          "recall": 0.837719
+        },
+        "OGRN": {
+          "gold": 93,
+          "recall": 1.0
+        },
+        "OGRNIP": {
+          "gold": 87,
+          "recall": 1.0
+        },
+        "PASSPORT": {
+          "gold": 120,
+          "recall": 0.875
+        },
+        "PHONE": {
+          "gold": 217,
+          "recall": 0.9447
+        },
+        "SNILS": {
+          "gold": 97,
+          "recall": 1.0
+        },
+        "TOKEN": {
+          "gold": 95,
+          "recall": 0.747368
+        }
+      },
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 12,
+      "started": "2026-12-18T22:34:38Z",
+      "elapsed_sec": 13.7,
+      "finished": "2026-12-18T22:34:38Z"
+    },
+    "alexen2_pii_ner_ru": {
+      "bench": "alexen2_pii_ner_ru",
+      "control": "guardrails",
+      "n": 1000,
+      "span_micro": {
+        "tp": 1044,
+        "fp": 12,
+        "fn": 226,
+        "precision": 0.988636,
+        "recall": 0.822047,
+        "f1": 0.897678
+      },
+      "per_type_recall": {
+        "EMAIL": {
+          "gold": 280,
+          "recall": 0.857143
+        },
+        "NAME": {
+          "gold": 580,
+          "recall": 0.67931
+        },
+        "PHONE": {
+          "gold": 410,
+          "recall": 1.0
+        }
+      },
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 12,
+      "started": "2026-12-18T22:34:43Z",
+      "elapsed_sec": 5.25,
+      "finished": "2026-12-18T22:34:43Z"
+    },
+    "alrosait_pii_synthetic_ru": {
+      "bench": "alrosait_pii_synthetic_ru",
+      "control": "guardrails",
+      "n": 2000,
+      "span_micro": {
+        "tp": 0,
+        "fp": 1898,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "per_type_recall": {},
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 12,
+      "started": "2026-12-18T22:34:49Z",
+      "elapsed_sec": 5.84,
+      "finished": "2026-12-18T22:34:49Z"
+    },
+    "redmadrobot_pii_benchmark": {
+      "bench": "redmadrobot_pii_benchmark",
+      "control": "guardrails",
+      "n": 2000,
+      "span_micro": {
+        "tp": 0,
+        "fp": 708,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "per_type_recall": {},
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 12,
+      "started": "2026-12-18T22:34:56Z",
+      "elapsed_sec": 7.19,
+      "finished": "2026-12-18T22:34:56Z"
+    },
+    "jayguard_ner_benchmark": {
+      "bench": "jayguard_ner_benchmark",
+      "control": "guardrails",
+      "n": 850,
+      "span_micro": {
+        "tp": 0,
+        "fp": 436,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "per_type_recall": {},
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 12,
+      "started": "2026-12-18T22:35:04Z",
+      "elapsed_sec": 7.6,
+      "finished": "2026-12-18T22:35:04Z"
+    },
+    "ru_pii_local": {
+      "bench": "ru_pii_local",
+      "control": "guardrails",
+      "n": 0,
+      "span_micro": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "per_type_recall": {},
+      "api": "http://127.0.0.1:9080/v1/scan",
+      "workers": 12,
+      "started": "2026-12-18T22:35:04Z",
+      "elapsed_sec": 0.0,
+      "finished": "2026-12-18T22:35:04Z"
+    }
+  },
+  "finished": "2026-12-18T22:35:04Z"
+}

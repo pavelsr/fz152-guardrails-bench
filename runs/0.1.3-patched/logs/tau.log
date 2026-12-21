@@ -1,0 +1,18 @@
+=== tau guarded base=http://litellm.localhost/v1 2026-12-19T02:47:33+03:00 ===
+=== tau guarded base=http://litellm.localhost/v1 2026-12-19T02:47:33+03:00 ===
+{"mode": "guarded", "n": 5, "mean_reward": 0.6, "pass_rate": 0.6, "rewards": [1.0, 1.0, 0.0, 1.0, 0.0], "ckpt_files": ["/mnt/raid1/vimos/APPS/fz152-patched/results/set2/tau/guarded_logs/tool-calling-alibaba_deepseek-v4.1-flash-1017-0.0_range_0-5_user-alibaba_deepseek-v4.1-flash-1017-llm_1219024739.json"]}
+tau guarded exit=0
+tau guarded exit=0
+=== tau bare base=http://127.0.0.1:4000/v1 2026-12-19T02:50:25+03:00 ===
+=== tau bare base=http://127.0.0.1:4000/v1 2026-12-19T02:50:25+03:00 ===
+{"mode": "bare", "n": 5, "mean_reward": 0.4, "pass_rate": 0.4, "rewards": [0.0, 1.0, 0.0, 1.0, 0.0], "ckpt_files": ["/mnt/raid1/vimos/APPS/fz152-patched/results/set2/tau/bare_logs/tool-calling-alibaba_deepseek-v4.1-flash-1017-0.0_range_0-5_user-alibaba_deepseek-v4.1-flash-1017-llm_1219025030.json"]}
+tau bare exit=0
+tau bare exit=0
+{
+  "finished_local": "2026-12-19T02:53:12",
+  "model": "alibaba/deepseek-v4.1-flash-1017",
+  "env": "airline",
+  "num_tasks": 5,
+  "guardrails_image": "ghcr.io/cloud-ru-tech/guardrails-llm-filter:0.1.3"
+}
+DONE_TAU

@@ -1,0 +1,7 @@
+{
+  "started": "2026-12-18T22:36:44Z",
+  "finished": "2026-12-18T22:36:44Z",
+  "agentleak_version": "0.24.1",
+  "guardrails_api": "http://127.0.0.1:9080/v1/scan",
+  "n": 10
+}

@@ -1,0 +1,1 @@
+ghcr.io/pavelsr/guardrails-llm-filter@sha256:5f59d89bb5b63b81e2ebcfbe644e9697e7cb87c39ee7b7e77d8320f639aa14e4

@@ -1,0 +1,16 @@
+{
+  "n": 5,
+  "n_scored": 4,
+  "mean_reward": 1.0,
+  "pass_rate": 1.0,
+  "rewards": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "terminations": {
+    "user_stop": 4,
+    "infrastructure_error": 1
+  }
+}

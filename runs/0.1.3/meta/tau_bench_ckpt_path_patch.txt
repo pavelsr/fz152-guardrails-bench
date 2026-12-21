@@ -1,0 +1,4 @@
+Patched vendors/tau-bench/tau_bench/run.py ckpt_path construction:
+replace '/' in model and user_model with '_' so LiteLLM ids like
+alibaba/deepseek-v4.1-flash-1017 do not create nested directories.
+Without this, task can succeed but checkpoint write raises FileNotFoundError.

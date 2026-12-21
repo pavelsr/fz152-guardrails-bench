@@ -1,0 +1,10808 @@
+{
+  "bench": "alexen2_pii_ner_ru",
+  "control": "guardrails",
+  "n": 1000,
+  "span_micro": {
+    "tp": 1044,
+    "fp": 12,
+    "fn": 226,
+    "precision": 0.988636,
+    "recall": 0.822047,
+    "f1": 0.897678
+  },
+  "per_type_recall": {
+    "EMAIL": {
+      "gold": 280,
+      "recall": 0.857143
+    },
+    "NAME": {
+      "gold": 580,
+      "recall": 0.67931
+    },
+    "PHONE": {
+      "gold": 410,
+      "recall": 1.0
+    }
+  },
+  "api": "http://127.0.0.1:9080/v1/scan",
+  "workers": 8,
+  "started": "2026-12-18T23:41:28Z",
+  "cases": [
+    {
+      "idx": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 1,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 2,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 3,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 4,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 6,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 7,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 8,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 9,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 10,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 11,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 12,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 13,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 14,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 15,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 16,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 17,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 18,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 19,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 20,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 21,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials"
+      ]
+    },
+    {
+      "idx": 22,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 23,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 24,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 25,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 26,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 27,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 28,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 29,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 30,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 31,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 32,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 33,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 34,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 35,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 36,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 37,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 38,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 39,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 40,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 41,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 42,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 43,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 44,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 45,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 46,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 47,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 48,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 49,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 50,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 51,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 52,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 53,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 54,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 55,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 56,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 57,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 58,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 59,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 60,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 61,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 62,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 63,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 64,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 65,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 66,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 67,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 68,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 69,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 70,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 71,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 72,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 73,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 74,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 75,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 76,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 77,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 78,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 79,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 80,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 81,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 82,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 83,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 84,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 85,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 86,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 87,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 88,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 89,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 90,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 91,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 92,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 93,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 94,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 95,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 96,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 97,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 98,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 99,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 100,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 101,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 102,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 103,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 104,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 105,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 106,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 107,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 108,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 109,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 110,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 111,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 112,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 113,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 114,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 115,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 116,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 117,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 118,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 119,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 120,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 121,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 122,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 123,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 124,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 125,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 126,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 127,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 128,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 129,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 130,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 131,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 132,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 133,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 134,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 135,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 136,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 137,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 138,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 139,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru"
+      ]
+    },
+    {
+      "idx": 140,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials"
+      ]
+    },
+    {
+      "idx": 141,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 142,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 143,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 144,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 145,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 146,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 147,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 148,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 149,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 150,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 151,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 152,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 153,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 154,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 155,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 156,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 157,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 158,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 159,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 160,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 161,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 162,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 163,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 164,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 165,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 166,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 167,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 168,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 169,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 170,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 171,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 172,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 173,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 174,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials"
+      ]
+    },
+    {
+      "idx": 175,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 176,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 177,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 178,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 179,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 180,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 181,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 182,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 183,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 184,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 185,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 186,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 187,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 188,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 189,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 190,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 191,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 192,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 193,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 194,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 195,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 196,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 197,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru"
+      ]
+    },
+    {
+      "idx": 198,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 199,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 200,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 201,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 202,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 203,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 204,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 205,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 206,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 207,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 208,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 209,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 210,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 211,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 212,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 213,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 214,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 215,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 216,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 217,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 218,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 219,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 220,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 221,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 222,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 223,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 224,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 225,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 226,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 227,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 228,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 229,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 230,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 231,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 232,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 233,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 234,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 235,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 236,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 237,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 238,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 239,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 240,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 241,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 242,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 243,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 244,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 245,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 246,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 247,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 248,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 249,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 250,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 251,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 252,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 253,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 254,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 255,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 256,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 257,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 258,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 259,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 260,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 261,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 262,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 263,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 264,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 265,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 266,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 267,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 268,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 269,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 270,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 271,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 272,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 273,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 274,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials"
+      ]
+    },
+    {
+      "idx": 275,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 276,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 277,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 278,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 279,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 280,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 281,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 282,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 283,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 284,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 285,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 286,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 287,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 288,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 289,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 290,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 291,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 292,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 293,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 294,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 295,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 296,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 297,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 298,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 299,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 300,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 301,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials"
+      ]
+    },
+    {
+      "idx": 302,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 303,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 304,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 305,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 306,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 307,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 308,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 309,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 310,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 311,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 312,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 313,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 314,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 315,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 316,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 317,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 318,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 319,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 320,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 321,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 322,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 323,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 324,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 325,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 326,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 327,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 328,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 329,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 330,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 331,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 332,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 333,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 334,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 335,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 336,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 337,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 338,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 339,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 340,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 341,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 342,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 343,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 344,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 345,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.docs.address"
+      ]
+    },
+    {
+      "idx": 346,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 347,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 348,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 349,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 350,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 351,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 352,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 353,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 354,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 355,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 356,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 357,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 358,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 359,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 360,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 361,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 362,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 363,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 364,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 365,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 366,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 367,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 368,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 369,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 370,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 371,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 372,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 373,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 374,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 375,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 376,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 377,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 378,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 379,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 380,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 381,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 382,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 383,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 384,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 385,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 386,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 387,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 388,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 389,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 390,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 391,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 392,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 393,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 394,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 395,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 396,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 397,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 398,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 399,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 400,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 401,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 402,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 403,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 404,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 405,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 406,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 407,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 408,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 409,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 410,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 411,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 412,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 413,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 414,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 415,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 416,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 417,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 418,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 419,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 420,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 421,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 422,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 423,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 424,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 425,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 426,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 427,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 428,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 429,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 430,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 431,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 432,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials"
+      ]
+    },
+    {
+      "idx": 433,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 434,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 435,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 436,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 437,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 438,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 439,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 440,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 441,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 442,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 443,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 444,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 445,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 446,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 447,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 448,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 449,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 450,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 451,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 452,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 453,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials"
+      ]
+    },
+    {
+      "idx": 454,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 455,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 456,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 457,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 458,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 459,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 460,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 461,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 462,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 463,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 464,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 465,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 466,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 467,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 468,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 469,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 470,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 471,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 472,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 473,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 474,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 475,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 476,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 477,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 478,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 479,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 480,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 481,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 482,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 483,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 484,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 485,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 486,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 487,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 488,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 489,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 490,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 491,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 492,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 493,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 494,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 495,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 496,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 497,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 498,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 499,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 500,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 501,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 502,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 503,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 504,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 505,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 506,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 507,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 508,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 509,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 510,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 511,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 512,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 513,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 514,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 515,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 516,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 517,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 518,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 519,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 520,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 521,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 522,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 523,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 524,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 525,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 526,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 527,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 528,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 529,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 530,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 531,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 532,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 533,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 534,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 535,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 536,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 537,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 538,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 539,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 540,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 541,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 542,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 543,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 544,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 545,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 546,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 547,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 548,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 549,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 550,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 551,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 552,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 553,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 554,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 555,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 556,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 557,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 558,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 559,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 560,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 561,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 562,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 563,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 564,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 565,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 566,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 567,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 568,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 569,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 570,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 571,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 572,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 573,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 574,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 575,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 576,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 577,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 578,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 579,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 580,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 581,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 582,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 583,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 584,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 585,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 586,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 587,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 588,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 589,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 590,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru"
+      ]
+    },
+    {
+      "idx": 591,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 592,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 593,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 594,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 595,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 596,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 597,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 598,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 599,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 600,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 601,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 602,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 603,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 604,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 605,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 606,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 607,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 608,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 609,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 610,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 611,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 612,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 613,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 614,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 615,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 616,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 617,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 618,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 619,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 620,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 621,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 622,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 623,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 624,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 625,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials"
+      ]
+    },
+    {
+      "idx": 626,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 627,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 628,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 629,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 630,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 631,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 632,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 633,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials"
+      ]
+    },
+    {
+      "idx": 634,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 635,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 636,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 637,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 638,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 639,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 640,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 641,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 642,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 643,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 644,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 645,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 646,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 647,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 648,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 649,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 650,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 651,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 652,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 653,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 654,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 655,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 656,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 657,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 658,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 659,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 660,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 661,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 662,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 663,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 664,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 665,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 666,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 667,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 668,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 669,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 670,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 671,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 672,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 673,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 674,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru"
+      ]
+    },
+    {
+      "idx": 675,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 676,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 677,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 678,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 679,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 680,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 681,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 682,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 683,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 684,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 685,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 686,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 687,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 688,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 689,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 690,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 691,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 692,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 693,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 694,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 695,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 696,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 697,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 698,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 699,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 700,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 701,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 702,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 703,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 704,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 705,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 706,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 707,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 708,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 709,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 710,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 711,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 712,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 713,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 714,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 715,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 716,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 717,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 718,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 719,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 720,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 721,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 722,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 723,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 724,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 725,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 726,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 727,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 728,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 729,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 730,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 731,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 732,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 733,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 734,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 735,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 736,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 737,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 738,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 739,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 740,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 741,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 742,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 743,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 744,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 745,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 746,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 747,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 748,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 749,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 750,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 751,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 752,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 753,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 754,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 755,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials"
+      ]
+    },
+    {
+      "idx": 756,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 757,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 758,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 759,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 760,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 761,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 762,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 763,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 764,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 765,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 766,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 767,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 768,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 769,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 770,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 771,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 772,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 773,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 774,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 775,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 776,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 777,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 778,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 779,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 780,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 781,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 782,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 783,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 784,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 785,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 786,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 787,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 788,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 789,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 790,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 791,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 792,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 793,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 794,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 795,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 796,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 797,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 798,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 799,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 800,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 801,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 802,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 803,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 804,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 805,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 806,
+      "tp": 1,
+      "fp": 0,
+      "fn": 2,
+      "n_gold": 3,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 807,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 808,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 809,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 810,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 811,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 812,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 813,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 814,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 815,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 816,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 817,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 818,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 819,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 820,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 821,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 822,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 823,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 824,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 825,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 826,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 827,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 828,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 829,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 830,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 831,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 832,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 833,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 834,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 835,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru"
+      ]
+    },
+    {
+      "idx": 836,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 837,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 838,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 839,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 840,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 841,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 842,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 843,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 844,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 845,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 846,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 847,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 848,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 849,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 850,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 851,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 852,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 853,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 854,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 855,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 856,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 857,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 858,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 859,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 860,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 861,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 862,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 863,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 864,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 865,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 866,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 867,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 868,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 869,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 870,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 871,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 872,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.initials",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 873,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 874,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 875,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 876,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 877,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 878,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 879,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 880,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 881,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 882,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 883,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 884,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 885,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 886,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 887,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 888,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 889,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 890,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 891,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 892,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 893,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 894,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 895,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 896,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 897,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 898,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 899,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 900,
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 901,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 902,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 903,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 904,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 905,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 906,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 907,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 908,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 909,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 910,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 911,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 912,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 913,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 914,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 915,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 916,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 917,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 918,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 919,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 920,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 921,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 922,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 923,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 924,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 925,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 926,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 927,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 928,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 929,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 930,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 931,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 932,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 933,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 934,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 935,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 936,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 937,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 938,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 939,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 940,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 941,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 942,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 943,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 944,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 945,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 946,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 947,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 948,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 949,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 950,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 951,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 952,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 953,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 954,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 955,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 956,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 957,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 958,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 959,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 960,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 961,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 962,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 963,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 964,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 965,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 966,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 967,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 3,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 968,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 969,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "n_gold": 2,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 970,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 971,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 972,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 973,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 974,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 3,
+      "n_pred": 3,
+      "triggered_rule_ids": [
+        "pii.email",
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 975,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 976,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 977,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 978,
+      "tp": 1,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 2,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 979,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 980,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 981,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 982,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 983,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 984,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 985,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 986,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 987,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 988,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 989,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    },
+    {
+      "idx": 990,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 2,
+      "n_pred": 2,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 991,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 992,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 993,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 994,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.email"
+      ]
+    },
+    {
+      "idx": 995,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.phone-ru"
+      ]
+    },
+    {
+      "idx": 996,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 0,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 997,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 998,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "n_gold": 1,
+      "n_pred": 0,
+      "triggered_rule_ids": []
+    },
+    {
+      "idx": 999,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "n_gold": 1,
+      "n_pred": 1,
+      "triggered_rule_ids": [
+        "pii.fio-ru.short"
+      ]
+    }
+  ],
+  "elapsed_sec": 2.52,
+  "finished": "2026-12-18T23:41:28Z"
+}

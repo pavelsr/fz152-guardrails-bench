@@ -1,0 +1,20 @@
+{
+  "tau": {
+    "status": "ok",
+    "error": null,
+    "metric": {
+      "guarded": {
+        "n": 50,
+        "mean_reward": 0.54
+      }
+    },
+    "elapsed_sec": 2628.471,
+    "partial_flags": {
+      "start_index": 0,
+      "end_index": -1,
+      "task_ids": null,
+      "num_trials": 1,
+      "env": "airline"
+    }
+  }
+}

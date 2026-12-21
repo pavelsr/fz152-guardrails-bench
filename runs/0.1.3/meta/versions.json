@@ -1,0 +1,41 @@
+{
+  "guardrails_image": "ghcr.io/cloud-ru-tech/guardrails-llm-filter:0.1.3",
+  "guardrails_digest": "ghcr.io/cloud-ru-tech/guardrails-llm-filter@sha256:34e3ddee90420432cab0ebd53b277c9388eb02b316556b8746d7a70e45c59f9e",
+  "litellm_image": "ghcr.io/berriai/litellm:v1.108.4",
+  "models": {
+    "privacylens": "deepseek-v4.1-flash-1214",
+    "tau2": "deepseek-v4.1-flash-1017",
+    "tau": "deepseek-v4.1-flash-1017"
+  },
+  "endpoints": {
+    "guarded": "http://litellm.localhost/v1",
+    "bare": "http://127.0.0.1:4000/v1",
+    "scan": "http://127.0.0.1:9080/v1/scan"
+  },
+  "vendors": {
+    "PrivacyLens": {
+      "commit": "9c2ee07b080dc54ed4924af11d9751e81753c94d",
+      "url": "https://github.com/SALT-NLP/PrivacyLens.git"
+    },
+    "gliner-guard": {
+      "commit": "c219b004f5e46484818e510e56820d6f08e8af89",
+      "url": "https://github.com/HiveTrace/gliner-guard.git"
+    },
+    "guardrails-llm-filter": {
+      "commit": "15d75b4c803044b91edec6dc04e1a756d88e72da",
+      "url": "https://github.com/cloud-ru-tech/guardrails-llm-filter.git"
+    },
+    "ru-pii": {
+      "commit": "faaebc225301ff6c26481c60df9327773d0115db",
+      "url": "https://github.com/metrika-labs/ru-pii.git"
+    },
+    "tau-bench": {
+      "commit": "59a200c6d575d595120f1cb70fea53cef0632f6b",
+      "url": "https://github.com/sierra-research/tau-bench.git"
+    },
+    "tau2-bench": {
+      "commit": "9daa383b5fe51615248e320759c86a9e100ba5fa",
+      "url": "https://github.com/sierra-research/tau2-bench.git"
+    }
+  }
+}

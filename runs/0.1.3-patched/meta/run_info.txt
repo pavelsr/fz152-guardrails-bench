@@ -1,0 +1,7 @@
+baseline_run=/mnt/raid1/vimos/APPS/fz152
+guardrails_image=ghcr.io/pavelsr/guardrails-llm-filter:0.1.3-patched
+guardrails_digest=ghcr.io/pavelsr/guardrails-llm-filter@sha256:5f59d89bb5b63b81e2ebcfbe644e9697e7cb87c39ee7b7e77d8320f639aa14e4
+image_id=sha256:5f59d89bb5b63b81e2ebcfbe644e9697e7cb87c39ee7b7e77d8320f639aa14e4
+git_commit=a8c7ef0c735d5fad284376c351884e7b8e9c85bb
+branch=patched
+prs=37,45,46,48,49,50

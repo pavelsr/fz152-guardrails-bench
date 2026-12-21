@@ -1,0 +1,13 @@
+vendors/
+.env
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+.pytest_cache/
+dist/
+/results/
+/reports/
+/logs/
+/meta/
+

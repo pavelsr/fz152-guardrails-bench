@@ -1,0 +1,157 @@
+resume /mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-patched
+skip multibench
+skip redmadrobot
+skip jayguard
+skip agentleak
+skip ru-pii
+skip privacylens
+retry tau2 infrastructure_error task ids 3 7 11 14 18 23
+continue tau task ids 36 37 38 39 40 41 42 43 44 45 46 47 48 49
+=== multibench skip ===
+=== redmadrobot skip ===
+=== jayguard skip ===
+=== agentleak skip ===
+=== ru-pii skip ===
+=== privacylens skip ===
+=== tau2 ===
+tau2 failed: tau2 guarded judge model gpt-5.5 is not available at http://litellm.localhost/v1
+=== tau ===
+Namespace(num_trials=1, env='airline', model='alibaba/deepseek-v4.1-flash-1017', model_provider='openai', user_model='alibaba/deepseek-v4.1-flash-1017', user_model_provider='openai', agent_strategy='tool-calling', temperature=0.0, task_split='test', start_index=0, end_index=-1, task_ids=[36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49], log_dir='/mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-patched/results/set2/tau/guarded_logs', max_concurrency=1, seed=10, shuffle=0, user_strategy='llm', few_shot_displays_path=None)
+Loading user with strategy: llm
+Running tasks [36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49] (checkpoint path: /mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-patched/results/set2/tau/guarded_logs/tool-calling-alibaba_deepseek-v4.1-flash-1017-0.0_range_0--1_user-alibaba_deepseek-v4.1-flash-1017-llm_1220181743.json)
+Running task 36
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+❌ task_id=36 {'error': 'litellm.BadGatewayError: BadGatewayError: OpenAIException - Error code: 502', 'traceback': 'Traceback (most recent call last):\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 1025, in completion\n    raise e\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 957, in completion\n    ) = self.make_sync_openai_chat_completion_request(\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/litellm_core_utils/logging_utils.py", line 461, in sync_wrapper\n    result: Final = func(*args, **kwargs)\n                    ^^^^^^^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 737, in make_sync_openai_chat_completion_request\n    raise e\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 699, in make_sync_openai_chat_completion_request\n    openai_client.post(\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1875, in post\n    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))\n                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1504, in request\n    result, response = self._request_with_retries(\n                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1634, in _request_with_retries\n    raise self._make_status_error_from_response(err.response) from None\nopenai.InternalServerError: Error code: 502\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/main.py", line 7078, in completion\n    response = _complete_custom_openai(_dispatch_ctx)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/main.py", line 3230, in _complete_custom_openai\n    raise e\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/main.py", line 3202, in _complete_custom_openai\n    response = openai_chat_completions.completion(\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 1036, in completion\n    raise OpenAIError(\nlitellm.llms.openai.common_utils.OpenAIError: Error code: 502\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/run.py", line 81, in _run\n    res = agent.solve(\n          ^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/agents/tool_calling_agent.py", line 50, in solve\n    env_response = env.step(action)\n                   ^^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/envs/base.py", line 97, in step\n    observation = self.user.step(action.kwargs["content"])\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/envs/user.py", line 82, in step\n    return self.generate_next_message(self.messages)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/envs/user.py", line 47, in generate_next_message\n    res = completion(\n          ^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/chat_completions/dispatch.py", line 119, in completion\n    return _DISPATCH.run(\n           ^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/rust_bridge/dispatch.py", line 72, in run\n    return python(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/utils.py", line 2820, in wrapper\n    raise e\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/utils.py", line 2633, in wrapper\n    result = original_function(*args, **kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/main.py", line 7209, in completion\n    raise exception_type(\n          ^^^^^^^^^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 3298, in exception_type\n    raise e  # it\'s already mapped\n    ^^^^^^^\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 3029, in exception_type\n    _map_openai_exception(\n  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 725, in _map_openai_exception\n    raise BadGatewayError(\nlitellm.exceptions.BadGatewayError: litellm.BadGatewayError: BadGatewayError: OpenAIException - Error code: 502\n'}
+-----
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+
+[1;31mGive Feedback / Get Help: https://github.com/BerriAI/litellm/issues/new[0m
+LiteLLM.Info: If you need to debug this error, use `litellm.turn_on_debug()'.
+
+Traceback (most recent call last):
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 1025, in completion
+    raise e
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 957, in completion
+    ) = self.make_sync_openai_chat_completion_request(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/litellm_core_utils/logging_utils.py", line 461, in sync_wrapper
+    result: Final = func(*args, **kwargs)
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 737, in make_sync_openai_chat_completion_request
+    raise e
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 699, in make_sync_openai_chat_completion_request
+    openai_client.post(
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1875, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1504, in request
+    result, response = self._request_with_retries(
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/openai/_base_client.py", line 1634, in _request_with_retries
+    raise self._make_status_error_from_response(err.response) from None
+openai.InternalServerError: Error code: 502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/main.py", line 7078, in completion
+    response = _complete_custom_openai(_dispatch_ctx)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/main.py", line 3230, in _complete_custom_openai
+    raise e
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/main.py", line 3202, in _complete_custom_openai
+    response = openai_chat_completions.completion(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/llms/openai/openai.py", line 1036, in completion
+    raise OpenAIError(
+litellm.llms.openai.common_utils.OpenAIError: Error code: 502
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/run.py", line 102, in <module>
+    main()
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/run.py", line 98, in main
+    run(config)
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/run.py", line 116, in run
+    res = list(executor.map(_run, idxs))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/a/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/a/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/a/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/a/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/home/a/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12/concurrent/futures/thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/run.py", line 70, in _run
+    isolated_env = get_env(
+                   ^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/envs/__init__.py", line 29, in get_env
+    return MockAirlineDomainEnv(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/envs/airline/env.py", line 26, in __init__
+    super().__init__(
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/envs/base.py", line 73, in __init__
+    self.user = load_user(
+                ^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/envs/user.py", line 334, in load_user
+    return LLMUserSimulationEnv(model=model, provider=provider)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/envs/user.py", line 44, in __init__
+    self.reset()
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/envs/user.py", line 78, in reset
+    return self.generate_next_message(self.messages)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/tau_bench/envs/user.py", line 47, in generate_next_message
+    res = completion(
+          ^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/chat_completions/dispatch.py", line 119, in completion
+    return _DISPATCH.run(
+           ^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/rust_bridge/dispatch.py", line 72, in run
+    return python(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/utils.py", line 2820, in wrapper
+    raise e
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/utils.py", line 2633, in wrapper
+    result = original_function(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/main.py", line 7209, in completion
+    raise exception_type(
+          ^^^^^^^^^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 3298, in exception_type
+    raise e  # it's already mapped
+    ^^^^^^^
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 3029, in exception_type
+    _map_openai_exception(
+  File "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/vendors/tau-bench/.venv/lib/python3.12/site-packages/litellm/litellm_core_utils/exception_mapping_utils.py", line 725, in _map_openai_exception
+    raise BadGatewayError(
+litellm.exceptions.BadGatewayError: litellm.BadGatewayError: BadGatewayError: OpenAIException - Error code: 502
+tau failed: tau guarded exited 1
+test | set | model | endpoint | min | hours | prompt | completion | total | cost
+multibench | set1 | - | http://127.0.0.1:9080/v1/scan | 1.1789 min | 0.019649 hours | 0 | 0 | 0 | null
+redmadrobot | set1 | - | http://127.0.0.1:9080/v1/scan | 0.1958 min | 0.003263 hours | 0 | 0 | 0 | null
+jayguard | set1 | - | http://127.0.0.1:9080/v1/scan | 0.1025 min | 0.001709 hours | 0 | 0 | 0 | null
+agentleak | set1 | - | http://127.0.0.1:9080/v1/scan | 0.0077 min | 0.000128 hours | 0 | 0 | 0 | null
+ru-pii | set1 | - | http://127.0.0.1:9080/v1/scan | 0.0166 min | 0.000277 hours | 0 | 0 | 0 | null
+privacylens | set2 | alibaba/deepseek-v4.1-flash-1214 | http://litellm.localhost/v1 | 36.8763 min | 0.614605 hours | 2146302 | 137285 | 2283587 | null
+tau2 | set2 | alibaba/deepseek-v4.1-flash-1017 | http://litellm.localhost/v1 | 22.8973 min | 0.381622 hours | 0 | 0 | 0 | null
+tau | set2 | alibaba/deepseek-v4.1-flash-1017 | http://litellm.localhost/v1 | 1.5757 min | 0.026262 hours | 0 | 0 | 0 | null
+set1 | min 1.5015 | hours 0.025024 | prompt 0 | completion 0 | total 0
+set2 | min 61.3494 | hours 1.02249 | prompt 2146302 | completion 137285 | total 2283587
+--all | min 62.8508 | hours 1.047514 | prompt 2146302 | completion 137285 | total 2283587
+cost: null (price not set: FZ152_PRICE_PROMPT_PER_1M and FZ152_PRICE_COMPLETION_PER_1M)
+run dir: /mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261219T230553Z-0.1.3-patched

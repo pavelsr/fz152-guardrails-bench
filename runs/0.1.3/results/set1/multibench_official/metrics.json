@@ -1,0 +1,58 @@
+{
+  "source": "vendors/guardrails-llm-filter/tests/benchmarks/pii_recall/multibench.py",
+  "finished_utc": "2026-12-18T22:38:10Z",
+  "published_MULTIBENCH_md": {
+    "hivetrace/pii-bench": {
+      "f1": 0.931,
+      "precision": 0.999,
+      "recall": 0.872
+    },
+    "alexen2/pii-ner-ru-benchmark": {
+      "f1": 0.898,
+      "precision": 0.989,
+      "recall": 0.822
+    },
+    "alrosait/pii-synthetic-ru": {
+      "f1": 0.829,
+      "precision": 0.924,
+      "recall": 0.751
+    }
+  },
+  "this_run": {
+    "hivetrace/pii-bench": {
+      "n": 1810,
+      "precision": 0.9990000000000001,
+      "recall": 0.9009999999999999,
+      "f1": 0.9470000000000001
+    },
+    "alexen2/pii-ner-ru-benchmark": {
+      "n": 1000,
+      "precision": 0.9890000000000001,
+      "recall": 0.8220000000000001,
+      "f1": 0.898
+    },
+    "alrosait/pii-synthetic-ru": {
+      "n": 2000,
+      "precision": 0.924,
+      "recall": 0.7509999999999999,
+      "f1": 0.8290000000000001
+    }
+  },
+  "deltas_vs_published": {
+    "hivetrace/pii-bench": {
+      "delta_f1": 0.016,
+      "delta_recall": 0.029,
+      "delta_precision": 0.0
+    },
+    "alexen2/pii-ner-ru-benchmark": {
+      "delta_f1": 0.0,
+      "delta_recall": 0.0,
+      "delta_precision": 0.0
+    },
+    "alrosait/pii-synthetic-ru": {
+      "delta_f1": 0.0,
+      "delta_recall": -0.0,
+      "delta_precision": 0.0
+    }
+  }
+}

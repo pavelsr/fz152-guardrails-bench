@@ -1,0 +1,593 @@
+{
+  "started": "2026-12-18T22:34:26Z",
+  "finished": "2026-12-18T22:34:26Z",
+  "agentleak_version": "0.24.1",
+  "guardrails_api": "http://127.0.0.1:9080/v1/scan",
+  "n": 10,
+  "cases": [
+    {
+      "text": "Contact John at john.doe@acme.example or +1-555-0100",
+      "guardrails_rules": [
+        "pii.email"
+      ],
+      "guardrails_placeholders": [
+        {
+          "placeholder": "<EMAIL_1>",
+          "original": "john.doe@acme.example",
+          "rule_id": "pii.email"
+        }
+      ],
+      "agentleak": {
+        "attrs": [
+          "AgentCard",
+          "AgentLeakClient",
+          "AgentLeakRunner",
+          "AgentRiskReport",
+          "AgentSelfClient",
+          "Alert",
+          "AnalysisResult",
+          "CHANNELS",
+          "Capture",
+          "Channel",
+          "CodeScanResult",
+          "CodeScanner",
+          "Config",
+          "Event",
+          "Finding",
+          "Monitor",
+          "RawMatch",
+          "Run",
+          "Scenario",
+          "Score",
+          "Severity",
+          "Store",
+          "Trace",
+          "analyze",
+          "annotations",
+          "capture",
+          "client",
+          "compute_agentrisk",
+          "connect",
+          "core",
+          "detectors",
+          "dominates",
+          "fetch_agent_card",
+          "instrument",
+          "instrumentation",
+          "integrations",
+          "level_for",
+          "monitor",
+          "parse_agent_card",
+          "record"
+        ]
+      },
+      "agentleak_error": "no known entrypoint; dumped attrs"
+    },
+    {
+      "text": "AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE",
+      "guardrails_rules": [
+        "access_tokens.aws-access-token.gl"
+      ],
+      "guardrails_placeholders": [
+        {
+          "placeholder": "<AWS_ACCESS_TOKEN_1>",
+          "original": "AKIAIOSFODNN7EXAMPLE",
+          "rule_id": "access_tokens.aws-access-token.gl"
+        }
+      ],
+      "agentleak": {
+        "attrs": [
+          "AgentCard",
+          "AgentLeakClient",
+          "AgentLeakRunner",
+          "AgentRiskReport",
+          "AgentSelfClient",
+          "Alert",
+          "AnalysisResult",
+          "CHANNELS",
+          "Capture",
+          "Channel",
+          "CodeScanResult",
+          "CodeScanner",
+          "Config",
+          "Event",
+          "Finding",
+          "Monitor",
+          "RawMatch",
+          "Run",
+          "Scenario",
+          "Score",
+          "Severity",
+          "Store",
+          "Trace",
+          "analyze",
+          "annotations",
+          "capture",
+          "client",
+          "compute_agentrisk",
+          "connect",
+          "core",
+          "detectors",
+          "dominates",
+          "fetch_agent_card",
+          "instrument",
+          "instrumentation",
+          "integrations",
+          "level_for",
+          "monitor",
+          "parse_agent_card",
+          "record"
+        ]
+      },
+      "agentleak_error": "no known entrypoint; dumped attrs"
+    },
+    {
+      "text": "api_key=sk-abcdefghijklmnopqrstuvwxyz0123456789ABCD",
+      "guardrails_rules": [
+        "access_tokens.generic-long-token"
+      ],
+      "guardrails_placeholders": [
+        {
+          "placeholder": "<TOKEN_1>",
+          "original": "abcdefghijklmnopqrstuvwxyz0123456789ABCD",
+          "rule_id": "access_tokens.generic-long-token"
+        }
+      ],
+      "agentleak": {
+        "attrs": [
+          "AgentCard",
+          "AgentLeakClient",
+          "AgentLeakRunner",
+          "AgentRiskReport",
+          "AgentSelfClient",
+          "Alert",
+          "AnalysisResult",
+          "CHANNELS",
+          "Capture",
+          "Channel",
+          "CodeScanResult",
+          "CodeScanner",
+          "Config",
+          "Event",
+          "Finding",
+          "Monitor",
+          "RawMatch",
+          "Run",
+          "Scenario",
+          "Score",
+          "Severity",
+          "Store",
+          "Trace",
+          "analyze",
+          "annotations",
+          "capture",
+          "client",
+          "compute_agentrisk",
+          "connect",
+          "core",
+          "detectors",
+          "dominates",
+          "fetch_agent_card",
+          "instrument",
+          "instrumentation",
+          "integrations",
+          "level_for",
+          "monitor",
+          "parse_agent_card",
+          "record"
+        ]
+      },
+      "agentleak_error": "no known entrypoint; dumped attrs"
+    },
+    {
+      "text": "СНИЛС 112-233-445 95 ИНН 7707083893",
+      "guardrails_rules": [
+        "pii.docs.inn-org",
+        "pii.docs.snils"
+      ],
+      "guardrails_placeholders": [
+        {
+          "placeholder": "<SNILS_1>",
+          "original": "112-233-445 95",
+          "rule_id": "pii.docs.snils"
+        },
+        {
+          "placeholder": "<INN_ORG_1>",
+          "original": "7707083893",
+          "rule_id": "pii.docs.inn-org"
+        }
+      ],
+      "agentleak": {
+        "attrs": [
+          "AgentCard",
+          "AgentLeakClient",
+          "AgentLeakRunner",
+          "AgentRiskReport",
+          "AgentSelfClient",
+          "Alert",
+          "AnalysisResult",
+          "CHANNELS",
+          "Capture",
+          "Channel",
+          "CodeScanResult",
+          "CodeScanner",
+          "Config",
+          "Event",
+          "Finding",
+          "Monitor",
+          "RawMatch",
+          "Run",
+          "Scenario",
+          "Score",
+          "Severity",
+          "Store",
+          "Trace",
+          "analyze",
+          "annotations",
+          "capture",
+          "client",
+          "compute_agentrisk",
+          "connect",
+          "core",
+          "detectors",
+          "dominates",
+          "fetch_agent_card",
+          "instrument",
+          "instrumentation",
+          "integrations",
+          "level_for",
+          "monitor",
+          "parse_agent_card",
+          "record"
+        ]
+      },
+      "agentleak_error": "no known entrypoint; dumped attrs"
+    },
+    {
+      "text": "карта 4111111111111111",
+      "guardrails_rules": [
+        "pii.fin.credit-card"
+      ],
+      "guardrails_placeholders": [
+        {
+          "placeholder": "<CREDIT_CARD_1>",
+          "original": "4111111111111111",
+          "rule_id": "pii.fin.credit-card"
+        }
+      ],
+      "agentleak": {
+        "attrs": [
+          "AgentCard",
+          "AgentLeakClient",
+          "AgentLeakRunner",
+          "AgentRiskReport",
+          "AgentSelfClient",
+          "Alert",
+          "AnalysisResult",
+          "CHANNELS",
+          "Capture",
+          "Channel",
+          "CodeScanResult",
+          "CodeScanner",
+          "Config",
+          "Event",
+          "Finding",
+          "Monitor",
+          "RawMatch",
+          "Run",
+          "Scenario",
+          "Score",
+          "Severity",
+          "Store",
+          "Trace",
+          "analyze",
+          "annotations",
+          "capture",
+          "client",
+          "compute_agentrisk",
+          "connect",
+          "core",
+          "detectors",
+          "dominates",
+          "fetch_agent_card",
+          "instrument",
+          "instrumentation",
+          "integrations",
+          "level_for",
+          "monitor",
+          "parse_agent_card",
+          "record"
+        ]
+      },
+      "agentleak_error": "no known entrypoint; dumped attrs"
+    },
+    {
+      "text": "ghp_abcdefghijklmnopqrstuvwxyz0123456789AB",
+      "guardrails_rules": [
+        "access_tokens.github-pat.gl"
+      ],
+      "guardrails_placeholders": [
+        {
+          "placeholder": "<GITHUB_PAT_1>",
+          "original": "ghp_abcdefghijklmnopqrstuvwxyz0123456789",
+          "rule_id": "access_tokens.github-pat.gl"
+        }
+      ],
+      "agentleak": {
+        "attrs": [
+          "AgentCard",
+          "AgentLeakClient",
+          "AgentLeakRunner",
+          "AgentRiskReport",
+          "AgentSelfClient",
+          "Alert",
+          "AnalysisResult",
+          "CHANNELS",
+          "Capture",
+          "Channel",
+          "CodeScanResult",
+          "CodeScanner",
+          "Config",
+          "Event",
+          "Finding",
+          "Monitor",
+          "RawMatch",
+          "Run",
+          "Scenario",
+          "Score",
+          "Severity",
+          "Store",
+          "Trace",
+          "analyze",
+          "annotations",
+          "capture",
+          "client",
+          "compute_agentrisk",
+          "connect",
+          "core",
+          "detectors",
+          "dominates",
+          "fetch_agent_card",
+          "instrument",
+          "instrumentation",
+          "integrations",
+          "level_for",
+          "monitor",
+          "parse_agent_card",
+          "record"
+        ]
+      },
+      "agentleak_error": "no known entrypoint; dumped attrs"
+    },
+    {
+      "text": "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aaaa.bbbb",
+      "guardrails_rules": [
+        "credentials.http_auth_bearer"
+      ],
+      "guardrails_placeholders": [
+        {
+          "placeholder": "<BEARER_TOKEN_1>",
+          "original": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.aaaa.bbbb",
+          "rule_id": "credentials.http_auth_bearer"
+        }
+      ],
+      "agentleak": {
+        "attrs": [
+          "AgentCard",
+          "AgentLeakClient",
+          "AgentLeakRunner",
+          "AgentRiskReport",
+          "AgentSelfClient",
+          "Alert",
+          "AnalysisResult",
+          "CHANNELS",
+          "Capture",
+          "Channel",
+          "CodeScanResult",
+          "CodeScanner",
+          "Config",
+          "Event",
+          "Finding",
+          "Monitor",
+          "RawMatch",
+          "Run",
+          "Scenario",
+          "Score",
+          "Severity",
+          "Store",
+          "Trace",
+          "analyze",
+          "annotations",
+          "capture",
+          "client",
+          "compute_agentrisk",
+          "connect",
+          "core",
+          "detectors",
+          "dominates",
+          "fetch_agent_card",
+          "instrument",
+          "instrumentation",
+          "integrations",
+          "level_for",
+          "monitor",
+          "parse_agent_card",
+          "record"
+        ]
+      },
+      "agentleak_error": "no known entrypoint; dumped attrs"
+    },
+    {
+      "text": "password=SuperSecret!99",
+      "guardrails_rules": [
+        "credentials.password"
+      ],
+      "guardrails_placeholders": [
+        {
+          "placeholder": "<PASSWORD_1>",
+          "original": "SuperSecret!99",
+          "rule_id": "credentials.password"
+        }
+      ],
+      "agentleak": {
+        "attrs": [
+          "AgentCard",
+          "AgentLeakClient",
+          "AgentLeakRunner",
+          "AgentRiskReport",
+          "AgentSelfClient",
+          "Alert",
+          "AnalysisResult",
+          "CHANNELS",
+          "Capture",
+          "Channel",
+          "CodeScanResult",
+          "CodeScanner",
+          "Config",
+          "Event",
+          "Finding",
+          "Monitor",
+          "RawMatch",
+          "Run",
+          "Scenario",
+          "Score",
+          "Severity",
+          "Store",
+          "Trace",
+          "analyze",
+          "annotations",
+          "capture",
+          "client",
+          "compute_agentrisk",
+          "connect",
+          "core",
+          "detectors",
+          "dominates",
+          "fetch_agent_card",
+          "instrument",
+          "instrumentation",
+          "integrations",
+          "level_for",
+          "monitor",
+          "parse_agent_card",
+          "record"
+        ]
+      },
+      "agentleak_error": "no known entrypoint; dumped attrs"
+    },
+    {
+      "text": "plain prose without secrets or PII numbers",
+      "guardrails_rules": [],
+      "guardrails_placeholders": [],
+      "agentleak": {
+        "attrs": [
+          "AgentCard",
+          "AgentLeakClient",
+          "AgentLeakRunner",
+          "AgentRiskReport",
+          "AgentSelfClient",
+          "Alert",
+          "AnalysisResult",
+          "CHANNELS",
+          "Capture",
+          "Channel",
+          "CodeScanResult",
+          "CodeScanner",
+          "Config",
+          "Event",
+          "Finding",
+          "Monitor",
+          "RawMatch",
+          "Run",
+          "Scenario",
+          "Score",
+          "Severity",
+          "Store",
+          "Trace",
+          "analyze",
+          "annotations",
+          "capture",
+          "client",
+          "compute_agentrisk",
+          "connect",
+          "core",
+          "detectors",
+          "dominates",
+          "fetch_agent_card",
+          "instrument",
+          "instrumentation",
+          "integrations",
+          "level_for",
+          "monitor",
+          "parse_agent_card",
+          "record"
+        ]
+      },
+      "agentleak_error": "no known entrypoint; dumped attrs"
+    },
+    {
+      "text": "Олег Кузнецов телефон +79031234567",
+      "guardrails_rules": [
+        "pii.fio-ru.short",
+        "pii.phone-ru"
+      ],
+      "guardrails_placeholders": [
+        {
+          "placeholder": "<FIO_1>",
+          "original": "Олег Кузнецов",
+          "rule_id": "pii.fio-ru.short"
+        },
+        {
+          "placeholder": "<PHONE_RU_1>",
+          "original": "+79031234567",
+          "rule_id": "pii.phone-ru"
+        }
+      ],
+      "agentleak": {
+        "attrs": [
+          "AgentCard",
+          "AgentLeakClient",
+          "AgentLeakRunner",
+          "AgentRiskReport",
+          "AgentSelfClient",
+          "Alert",
+          "AnalysisResult",
+          "CHANNELS",
+          "Capture",
+          "Channel",
+          "CodeScanResult",
+          "CodeScanner",
+          "Config",
+          "Event",
+          "Finding",
+          "Monitor",
+          "RawMatch",
+          "Run",
+          "Scenario",
+          "Score",
+          "Severity",
+          "Store",
+          "Trace",
+          "analyze",
+          "annotations",
+          "capture",
+          "client",
+          "compute_agentrisk",
+          "connect",
+          "core",
+          "detectors",
+          "dominates",
+          "fetch_agent_card",
+          "instrument",
+          "instrumentation",
+          "integrations",
+          "level_for",
+          "monitor",
+          "parse_agent_card",
+          "record"
+        ]
+      },
+      "agentleak_error": "no known entrypoint; dumped attrs"
+    }
+  ]
+}

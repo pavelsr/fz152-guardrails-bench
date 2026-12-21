@@ -1,0 +1,16 @@
+{
+  "mode": "bare",
+  "n": 5,
+  "mean_reward": 0.4,
+  "pass_rate": 0.4,
+  "rewards": [
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "ckpt_files": [
+    "/mnt/raid1/vimos/APPS/fz152-patched/results/set2/tau/bare_logs/tool-calling-alibaba_deepseek-v4.1-flash-1017-0.0_range_0-5_user-alibaba_deepseek-v4.1-flash-1017-llm_1219025030.json"
+  ]
+}

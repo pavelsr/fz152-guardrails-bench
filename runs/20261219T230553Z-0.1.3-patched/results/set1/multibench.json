@@ -1,0 +1,51 @@
+{
+  "harness": "vendors/guardrails-llm-filter/tests/benchmarks/pii_recall/multibench.py",
+  "alrosait_n": 2000,
+  "scan_url_required": "http://localhost:9080/v1/scan",
+  "python": "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/.venv/bin/python3",
+  "datasets": [
+    {
+      "dataset": "hivetrace/pii-bench",
+      "n": 1810,
+      "precision": 0.9990000000000001,
+      "recall": 0.9009999999999999,
+      "f1": 0.9470000000000001
+    },
+    {
+      "dataset": "alexen2/pii-ner-ru-benchmark",
+      "n": 1000,
+      "precision": 0.9890000000000001,
+      "recall": 0.8220000000000001,
+      "f1": 0.898
+    },
+    {
+      "dataset": "alrosait/pii-synthetic-ru",
+      "n": 2000,
+      "precision": 0.924,
+      "recall": 0.7509999999999999,
+      "f1": 0.8290000000000001
+    }
+  ],
+  "stdout_tail": [
+    "span-level:  precision 98.9%  recall 82.2%  F1 89.8%",
+    "char-level:  precision 98.3%  recall 76.6%  F1 86.1%  specificity 98.74%",
+    "",
+    "### alrosait/pii-synthetic-ru  (2000 примеров, 2334 PII-спанов)",
+    "тип         gold  recall  type-rec",
+    "NAME        1237   60.5%     60.5%",
+    "ADDRESS     1097   91.5%     91.4%",
+    "—         ",
+    "span-level:  precision 92.4%  recall 75.1%  F1 82.9%",
+    "char-level:  precision 92.6%  recall 70.6%  F1 80.1%  specificity 99.01%",
+    "",
+    "",
+    "=== СВОДКА (span-level) ===",
+    "датасет                              n   prec    rec     F1",
+    "hivetrace/pii-bench               1810  99.9%  90.1%  94.7%",
+    "alexen2/pii-ner-ru-benchmark      1000  98.9%  82.2%  89.8%",
+    "alrosait/pii-synthetic-ru         2000  92.4%  75.1%  82.9%",
+    "",
+    "ROC-AUC: не определён — regex-маскер бинарен и не выдаёт score/порог;",
+    "отчёт даёт рабочую точку (precision/recall/F1) и specificity вместо кривой."
+  ]
+}

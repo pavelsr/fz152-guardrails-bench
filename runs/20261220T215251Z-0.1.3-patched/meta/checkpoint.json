@@ -1,0 +1,12 @@
+{
+  "run_dir": "/mnt/raid1/vimos/APPS/fz152-guardrails-bench/runs/20261220T215251Z-0.1.3-patched",
+  "updated_utc": "2026-12-20T22:36:39Z",
+  "reason": "finished",
+  "completed_tests": [
+    "tau"
+  ],
+  "pending": [],
+  "tau2": {},
+  "tau": {},
+  "resume_command": "uv run fz152-bench run --resume runs/20261220T215251Z-0.1.3-patched"
+}
